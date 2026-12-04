@@ -71,6 +71,22 @@
   "small-violation-management-defect": {
    "tg": "off",
    "max": "off"
+  },
+  "knowledge-resource-of-power": {
+   "tg": "off",
+   "max": "off"
+  },
+  "managing-an-illusion": {
+   "tg": "off",
+   "max": "off"
+  },
+  "observer-effect": {
+   "tg": "off",
+   "max": "off"
+  },
+  "situation-center-roi": {
+   "tg": "off",
+   "max": "off"
   }
  }
 }
