@@ -5,7 +5,7 @@
  "site-reports-distort-the-picture": "96b80ded95af",
  "retail-chain-inspection-checklist": "303bf41d2875",
  "fake-returns-at-checkout": "8ee10b841238",
- "how-to-reduce-store-losses": "16d30b1a122b",
+ "how-to-reduce-store-losses": "9249c17469bb",
  "more-cameras-not-more-control": "03e2c526464a",
  "signs-of-quiet-sabotage": "6c7ef9e693cd",
  "store-control-zones": "88964ad401e0",
@@ -22,5 +22,9 @@
  "managing-an-illusion": "29f3894002e0",
  "observer-effect": "8388d56246ff",
  "situation-center-pilot": "c99040d622d2",
- "situation-center-roi": "e5c620ba9f41"
+ "situation-center-roi": "e5c620ba9f41",
+ "checkout-queues-breakdown": "cd687556ab0e",
+ "in-house-situation-center-or-service": "c6b4c4ff06a6",
+ "independent-control-resistance": "bc5a8716df9a",
+ "remote-monitoring-readiness": "c8989034d36e"
 }
