@@ -1,7 +1,7 @@
 {
   "name": "ECO-PRO",
-  "site": "https://pro-nas.pro",
-  "siteLabel": "pro-nas.pro",
+  "site": "https://eco-system.pro",
+  "siteLabel": "eco-system.pro",
   "author": "",
   "avatar": "",
   "logo": "logo.png",
@@ -27,9 +27,9 @@
   "pattern": "dots",
   "cta": {
     "title": "Сколько ваша сеть теряет без контура реакции?",
-    "text": "На встрече покажем реальные кейсы и соберём чек-лист для пилота: 2 недели, удалённое подключение, на ваших камерах.",
+    "text": "На встрече покажем кейсы и соберём чек-лист пилота на вашей инфраструктуре.",
     "label": "Записаться на встречу →",
-    "url": "https://pro-nas.pro/#vstrecha"
+    "url": "https://eco-system.pro/#vstrecha"
   },
-  "_source": "Дизайн-система ECO-PRO — светлая тема сайта (specs/03-design.md §0: 06.11.2026 тёмный редизайн отменён, вернули стиль pro-nas.pro). Цвета — токены src/app/globals.css :root: background #FFFFFF, foreground #000000, card/muted #F5F5F5, muted-foreground #6B6B6B, border #E0E0E0, brand #D51317, brand-bg = brand 8 % на белом; radius = --radius 0.5rem. Шрифт текста — Geologica (@fontsource-variable/geologica в package.json). siteLabel и CTA — целевой домен pro-nas.pro (форма «Записаться на встречу» #vstrecha); пока сайт на eco-pro.nikalimp.ru, каналы выключены, CTA в постах не используется."
+  "_source": "Дизайн-система ECO-PRO — светлая тема сайта (specs/03-design.md §0: 06.11.2026 тёмный редизайн отменён, вернули стиль pro-nas.pro). Цвета — токены src/app/globals.css :root: background #FFFFFF, foreground #000000, card/muted #F5F5F5, muted-foreground #6B6B6B, border #E0E0E0, brand #D51317, brand-bg = brand 8 % на белом; radius = --radius 0.5rem. Шрифт текста — Geologica (@fontsource-variable/geologica в package.json). Домен страниц и CTA — eco-system.pro."
 }
