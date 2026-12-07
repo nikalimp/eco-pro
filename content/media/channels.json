@@ -87,6 +87,10 @@
   "situation-center-roi": {
    "tg": "off",
    "max": "off"
+  },
+  "how-to-reduce-store-losses": {
+   "tg": "off",
+   "max": "off"
   }
  }
 }
