@@ -104,11 +104,11 @@
   },
   "channels": {
     "runner": "ci",
-    "telegram": "@vynosim_za",
-    "telegram_public": "https://t.me/s/vynosim_za",
+    "telegram": "@ecosystempro",
+    "telegram_public": "https://t.me/s/ecosystempro",
     "max": null,
-    "enabled": false,
-    "note": "Каналы клиента: @vynosim_za и канал в MAX (Сергей, 13.10). Бот-администратор и секреты TELEGRAM_BOT_TOKEN, TELEGRAM_CHAT_ID (MAX_BOT_TOKEN, MAX_CHAT_ID) ещё не заданы — до них enabled: false. TELEGRAPH_TOKEN не нужен."
+    "enabled": true,
+    "bot": "@nikalimpbot"
   },
   "notify": "telegram_bot",
   "analytics": {
