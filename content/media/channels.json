@@ -91,6 +91,10 @@
   "how-to-reduce-store-losses": {
    "tg": "off",
    "max": "off"
+  },
+  "checkout-queues-breakdown": {
+   "tg": "https://t.me/ecosystempro/2",
+   "max": "off"
   }
  }
 }
