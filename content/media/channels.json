@@ -95,6 +95,14 @@
   "checkout-queues-breakdown": {
    "tg": "https://t.me/ecosystempro/2",
    "max": "off"
+  },
+  "in-house-situation-center-or-service": {
+   "tg": "https://t.me/ecosystempro/3",
+   "max": "off"
+  },
+  "independent-control-resistance": {
+   "tg": "https://t.me/ecosystempro/4",
+   "max": "off"
   }
  }
 }
