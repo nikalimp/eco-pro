@@ -103,6 +103,10 @@
   "independent-control-resistance": {
    "tg": "https://t.me/ecosystempro/4",
    "max": "off"
+  },
+  "remote-monitoring-readiness": {
+   "tg": "https://t.me/ecosystempro/5",
+   "max": "off"
   }
  }
 }
