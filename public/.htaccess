@@ -82,6 +82,13 @@ RedirectMatch 404 ^/api/logs/
 # Тестовый адрес eco-pro.nikalimp.ru закрыт от индексации до переезда на pro-nas.pro (12.11.2026: Google уже показывал его страницы).
 # Заголовок вместо noindex в коде: сборка одна и та же, на боевом домене он не сработает. Страницы при этом можно обходить — так поисковик увидит noindex и уберёт их.
 <IfModule mod_headers.c>
+  Header always set X-Content-Type-Options "nosniff"
+  Header always set Referrer-Policy "strict-origin-when-cross-origin"
+  Header always set X-Frame-Options "SAMEORIGIN"
+  Header always set Strict-Transport-Security "max-age=31536000"
+  <FilesMatch "\.(html|xml|txt)$">
+    Header set Cache-Control "public, max-age=0, must-revalidate"
+  </FilesMatch>
   <If "%{HTTP_HOST} == 'eco-pro.nikalimp.ru'">
     Header always set X-Robots-Tag "noindex, nofollow"
   </If>
