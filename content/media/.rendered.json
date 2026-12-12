@@ -26,5 +26,10 @@
  "checkout-queues-breakdown": "cd687556ab0e",
  "in-house-situation-center-or-service": "c6b4c4ff06a6",
  "independent-control-resistance": "bc5a8716df9a",
- "remote-monitoring-readiness": "c8989034d36e"
+ "remote-monitoring-readiness": "c8989034d36e",
+ "computer-vision-and-operator": "d07765e8ea93",
+ "digital-checklists-photo-reports": "37ef326fcf5a",
+ "ppe-control-video-analytics": "a0600a107a41",
+ "preparing-cameras-for-computer-vision": "511f0ee16aff",
+ "video-analytics-on-existing-cameras": "2047a52b7743"
 }
