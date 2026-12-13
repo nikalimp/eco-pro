@@ -56,7 +56,7 @@ export const site = {
 
   // Обработчик заявок на хостинге (public/api/lead.php): письмо на почту + сообщение в Telegram-группу
   leadEndpoint: "/api/lead.php",
-  metrikaId: 0, // TODO(Ник): номер счётчика Яндекс Метрики — до запуска
+  metrikaId: 115052539,
 };
 
 export const nav = [
