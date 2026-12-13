@@ -1,41 +1,298 @@
 {
  "host": "eco-system.pro",
- "generated": "2026-12-13T04:53:07.427Z",
+ "generated": "2026-12-13T05:33:36.375Z",
  "period": [
   "2026-11-15",
   "2026-12-12"
  ],
  "webmaster": {
   "host": "https://eco-system.pro/",
-  "sitemapAdded": null,
-  "verified": false,
+  "sitemapAdded": {
+   "url": "https://eco-system.pro/sitemap.xml",
+   "status": 504,
+   "body": ""
+  },
+  "verified": true,
   "candidates": [
-   "https://eco-system.pro/ verified=false",
+   "https://eco-system.pro/ verified=true",
    "http://eco-system.pro/ verified=false"
   ],
   "summary": {
-   "error": "404 https://api.webmaster.yandex.net/v4/user/120314602/hosts/https%3Aeco-system.pro%3A443/summary: {\"host_id\":\"https:eco-system.pro:443\",\"error_message\":\"Host not verified by user\",\"error_code\":\"HOST_NOT_VERIFIED\"}"
+   "error": "404 https://api.webmaster.yandex.net/v4/user/120314602/hosts/https%3Aeco-system.pro%3A443/summary: {\"host_id\":null,\"error_message\":\"Host \\\"https:eco-system.pro:443\\\" is not loaded in Ya.Webmaster yet\",\"error_code\":\"HOST_NOT_LOADED\"}"
   },
   "queries": {
-   "error": "404 https://api.webmaster.yandex.net/v4/user/120314602/hosts/https%3Aeco-system.pro%3A443/search-queries/popular: {\"host_id\":\"https:eco-system.pro:443\",\"error_message\":\"Host not verified by user\",\"error_code\":\"HOST_NOT_VERIFIED\"}"
+   "error": "404 https://api.webmaster.yandex.net/v4/user/120314602/hosts/https%3Aeco-system.pro%3A443/search-queries/popular: {\"host_id\":null,\"error_message\":\"Host \\\"https:eco-system.pro:443\\\" is not loaded in Ya.Webmaster yet\",\"error_code\":\"HOST_NOT_LOADED\"}"
   },
   "history": {
-   "error": "404 https://api.webmaster.yandex.net/v4/user/120314602/hosts/https%3Aeco-system.pro%3A443/search-queries/all/history: {\"host_id\":\"https:eco-system.pro:443\",\"error_message\":\"Host not verified by user\",\"error_code\":\"HOST_NOT_VERIFIED\"}"
+   "error": "404 https://api.webmaster.yandex.net/v4/user/120314602/hosts/https%3Aeco-system.pro%3A443/search-queries/all/history: {\"host_id\":null,\"error_message\":\"Host \\\"https:eco-system.pro:443\\\" is not loaded in Ya.Webmaster yet\",\"error_code\":\"HOST_NOT_LOADED\"}"
   },
   "indexing": {
-   "error": "404 https://api.webmaster.yandex.net/v4/user/120314602/hosts/https%3Aeco-system.pro%3A443/indexing/history: {\"host_id\":\"https:eco-system.pro:443\",\"error_message\":\"Host not verified by user\",\"error_code\":\"HOST_NOT_VERIFIED\"}"
+   "error": "404 https://api.webmaster.yandex.net/v4/user/120314602/hosts/https%3Aeco-system.pro%3A443/indexing/history: {\"host_id\":null,\"error_message\":\"Host \\\"https:eco-system.pro:443\\\" is not loaded in Ya.Webmaster yet\",\"error_code\":\"HOST_NOT_LOADED\"}"
   },
   "inSearch": {
-   "error": "404 https://api.webmaster.yandex.net/v4/user/120314602/hosts/https%3Aeco-system.pro%3A443/search-urls/in-search/history: {\"host_id\":\"https:eco-system.pro:443\",\"error_message\":\"Host not verified by user\",\"error_code\":\"HOST_NOT_VERIFIED\"}"
+   "error": "404 https://api.webmaster.yandex.net/v4/user/120314602/hosts/https%3Aeco-system.pro%3A443/search-urls/in-search/history: {\"host_id\":null,\"error_message\":\"Host \\\"https:eco-system.pro:443\\\" is not loaded in Ya.Webmaster yet\",\"error_code\":\"HOST_NOT_LOADED\"}"
   },
   "sitemaps": {
-   "error": "404 https://api.webmaster.yandex.net/v4/user/120314602/hosts/https%3Aeco-system.pro%3A443/sitemaps: {\"host_id\":\"https:eco-system.pro:443\",\"error_message\":\"Host not verified by user\",\"error_code\":\"HOST_NOT_VERIFIED\"}"
+   "sitemaps": []
   },
   "diagnostics": {
-   "error": "404 https://api.webmaster.yandex.net/v4/user/120314602/hosts/https%3Aeco-system.pro%3A443/diagnostics: {\"host_id\":\"https:eco-system.pro:443\",\"error_message\":\"Host not verified by user\",\"error_code\":\"HOST_NOT_VERIFIED\"}"
+   "problems": {
+    "URL_ALERT_4XX": {
+     "severity": "RECOMMENDATION",
+     "state": "NOT_APPLICABLE",
+     "last_state_update": null
+    },
+    "TOO_MANY_DOMAINS_ON_SEARCH": {
+     "severity": "POSSIBLE_PROBLEM",
+     "state": "ABSENT",
+     "last_state_update": null
+    },
+    "ERRORS_IN_SITEMAPS": {
+     "severity": "POSSIBLE_PROBLEM",
+     "state": "ABSENT",
+     "last_state_update": null
+    },
+    "URL_ALERT_5XX": {
+     "severity": "CRITICAL",
+     "state": "NOT_APPLICABLE",
+     "last_state_update": null
+    },
+    "VIDEOHOST_OFFER_FAILED": {
+     "severity": "POSSIBLE_PROBLEM",
+     "state": "ABSENT",
+     "last_state_update": null
+    },
+    "NO_SITEMAPS": {
+     "severity": "POSSIBLE_PROBLEM",
+     "state": "ABSENT",
+     "last_state_update": null
+    },
+    "MAIN_MIRROR_IS_NOT_HTTPS": {
+     "severity": "POSSIBLE_PROBLEM",
+     "state": "ABSENT",
+     "last_state_update": null
+    },
+    "THREATS": {
+     "severity": "FATAL",
+     "state": "ABSENT",
+     "last_state_update": null
+    },
+    "INSIGNIFICANT_CGI_PARAMETER": {
+     "severity": "RECOMMENDATION",
+     "state": "NOT_APPLICABLE",
+     "last_state_update": null
+    },
+    "MAIN_PAGE_REDIRECTS": {
+     "severity": "POSSIBLE_PROBLEM",
+     "state": "NOT_APPLICABLE",
+     "last_state_update": null
+    },
+    "FAVICON_PROBLEM": {
+     "severity": "RECOMMENDATION",
+     "state": "ABSENT",
+     "last_state_update": null
+    },
+    "SOFT_404": {
+     "severity": "POSSIBLE_PROBLEM",
+     "state": "ABSENT",
+     "last_state_update": null
+    },
+    "DOCUMENTS_MISSING_DESCRIPTION": {
+     "severity": "POSSIBLE_PROBLEM",
+     "state": "ABSENT",
+     "last_state_update": null
+    },
+    "NOT_IN_SPRAV": {
+     "severity": "RECOMMENDATION",
+     "state": "ABSENT",
+     "last_state_update": null
+    },
+    "BIG_FAVICON_ABSENT": {
+     "severity": "RECOMMENDATION",
+     "state": "ABSENT",
+     "last_state_update": null
+    },
+    "ERROR_IN_ROBOTS_TXT": {
+     "severity": "POSSIBLE_PROBLEM",
+     "state": "ABSENT",
+     "last_state_update": null
+    },
+    "NO_METRIKA_COUNTER_BINDING": {
+     "severity": "POSSIBLE_PROBLEM",
+     "state": "ABSENT",
+     "last_state_update": null
+    },
+    "CONNECT_FAILED": {
+     "severity": "FATAL",
+     "state": "NOT_APPLICABLE",
+     "last_state_update": null
+    },
+    "NO_ROBOTS_TXT": {
+     "severity": "POSSIBLE_PROBLEM",
+     "state": "NOT_APPLICABLE",
+     "last_state_update": null
+    },
+    "DOCUMENTS_MISSING_TITLE": {
+     "severity": "POSSIBLE_PROBLEM",
+     "state": "ABSENT",
+     "last_state_update": null
+    },
+    "FAVICON_ERROR": {
+     "severity": "POSSIBLE_PROBLEM",
+     "state": "ABSENT",
+     "last_state_update": null
+    },
+    "NOT_MOBILE_FRIENDLY": {
+     "severity": "RECOMMENDATION",
+     "state": "NOT_APPLICABLE",
+     "last_state_update": null
+    },
+    "SLOW_AVG_RESPONSE_TIME": {
+     "severity": "CRITICAL",
+     "state": "NOT_APPLICABLE",
+     "last_state_update": null
+    },
+    "DISALLOWED_IN_ROBOTS": {
+     "severity": "FATAL",
+     "state": "NOT_APPLICABLE",
+     "last_state_update": null
+    },
+    "NO_REGIONS": {
+     "severity": "RECOMMENDATION",
+     "state": "ABSENT",
+     "last_state_update": null
+    },
+    "DUPLICATE_CONTENT_ATTRS": {
+     "severity": "POSSIBLE_PROBLEM",
+     "state": "ABSENT",
+     "last_state_update": null
+    },
+    "DNS_ERROR": {
+     "severity": "FATAL",
+     "state": "NOT_APPLICABLE",
+     "last_state_update": null
+    },
+    "NO_METRIKA_COUNTER_CRAWL_ENABLED": {
+     "severity": "POSSIBLE_PROBLEM",
+     "state": "ABSENT",
+     "last_state_update": null
+    },
+    "VIDEOHOST_OFFER_NEED_PAPER": {
+     "severity": "POSSIBLE_PROBLEM",
+     "state": "ABSENT",
+     "last_state_update": null
+    },
+    "MAIN_PAGE_ERROR": {
+     "severity": "FATAL",
+     "state": "NOT_APPLICABLE",
+     "last_state_update": null
+    },
+    "DUPLICATE_PAGES": {
+     "severity": "POSSIBLE_PROBLEM",
+     "state": "ABSENT",
+     "last_state_update": null
+    },
+    "NO_SITEMAP_MODIFICATIONS": {
+     "severity": "POSSIBLE_PROBLEM",
+     "state": "ABSENT",
+     "last_state_update": null
+    }
+   }
   }
  },
  "metrika": {
-  "error": "Счётчик для eco-system.pro не найден. Есть: 113548506 nikalimp.ru, 112779075 uraldoma.ru, 114661158 alymp.ru, 114137119 chinana.ru, 114491110 hvalacloud.com, 114227234 mixerekb.ru, 104606240 nikalimp.webflow.io, 55004923 школатанца154.рф, 94066050 rootster.ru, 113418282 yandex.ru/maps, 112374921 yandex.ru/maps"
+  "counter": {
+   "id": 115052539,
+   "site": "eco-system.pro",
+   "status": "Active"
+  },
+  "metrics": [
+   "ym:s:visits",
+   "ym:s:users",
+   "ym:s:bounceRate",
+   "ym:s:avgVisitDurationSeconds"
+  ],
+  "sources": {
+   "totals": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "rows": []
+  },
+  "referers": {
+   "totals": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "rows": []
+  },
+  "ai": [],
+  "landing": {
+   "totals": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "rows": []
+  },
+  "landing90": {
+   "totals": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "rows": []
+  },
+  "daily": {
+   "totals": [
+    0,
+    0
+   ],
+   "rows": []
+  },
+  "goalsAny": {
+   "totals": [
+    0
+   ],
+   "rows": []
+  },
+  "leads": {
+   "goals": [
+    {
+     "id": 732913612,
+     "name": "Заявка отправлена (lead)"
+    }
+   ],
+   "bySource": {
+    "totals": [
+     0
+    ],
+    "rows": []
+   },
+   "byLanding": {
+    "totals": [
+     0
+    ],
+    "rows": []
+   },
+   "daily": {
+    "totals": [
+     0
+    ],
+    "rows": []
+   },
+   "byLanding90": {
+    "totals": [
+     0
+    ],
+    "rows": []
+   }
+  }
  }
 }
