@@ -1,0 +1,41 @@
+{
+ "host": "eco-system.pro",
+ "generated": "2026-12-13T04:43:07.111Z",
+ "period": [
+  "2026-11-15",
+  "2026-12-12"
+ ],
+ "webmaster": {
+  "host": "https://eco-system.pro/",
+  "sitemapAdded": null,
+  "verified": false,
+  "candidates": [
+   "https://eco-system.pro/ verified=false",
+   "http://eco-system.pro/ verified=false"
+  ],
+  "summary": {
+   "error": "404 https://api.webmaster.yandex.net/v4/user/120314602/hosts/https%3Aeco-system.pro%3A443/summary: {\"host_id\":\"https:eco-system.pro:443\",\"error_message\":\"Host not verified by user\",\"error_code\":\"HOST_NOT_VERIFIED\"}"
+  },
+  "queries": {
+   "error": "404 https://api.webmaster.yandex.net/v4/user/120314602/hosts/https%3Aeco-system.pro%3A443/search-queries/popular: {\"host_id\":\"https:eco-system.pro:443\",\"error_message\":\"Host not verified by user\",\"error_code\":\"HOST_NOT_VERIFIED\"}"
+  },
+  "history": {
+   "error": "404 https://api.webmaster.yandex.net/v4/user/120314602/hosts/https%3Aeco-system.pro%3A443/search-queries/all/history: {\"host_id\":\"https:eco-system.pro:443\",\"error_message\":\"Host not verified by user\",\"error_code\":\"HOST_NOT_VERIFIED\"}"
+  },
+  "indexing": {
+   "error": "404 https://api.webmaster.yandex.net/v4/user/120314602/hosts/https%3Aeco-system.pro%3A443/indexing/history: {\"host_id\":\"https:eco-system.pro:443\",\"error_message\":\"Host not verified by user\",\"error_code\":\"HOST_NOT_VERIFIED\"}"
+  },
+  "inSearch": {
+   "error": "404 https://api.webmaster.yandex.net/v4/user/120314602/hosts/https%3Aeco-system.pro%3A443/search-urls/in-search/history: {\"host_id\":\"https:eco-system.pro:443\",\"error_message\":\"Host not verified by user\",\"error_code\":\"HOST_NOT_VERIFIED\"}"
+  },
+  "sitemaps": {
+   "error": "404 https://api.webmaster.yandex.net/v4/user/120314602/hosts/https%3Aeco-system.pro%3A443/sitemaps: {\"host_id\":\"https:eco-system.pro:443\",\"error_message\":\"Host not verified by user\",\"error_code\":\"HOST_NOT_VERIFIED\"}"
+  },
+  "diagnostics": {
+   "error": "404 https://api.webmaster.yandex.net/v4/user/120314602/hosts/https%3Aeco-system.pro%3A443/diagnostics: {\"host_id\":\"https:eco-system.pro:443\",\"error_message\":\"Host not verified by user\",\"error_code\":\"HOST_NOT_VERIFIED\"}"
+  }
+ },
+ "metrika": {
+  "error": "Счётчик для eco-system.pro не найден. Есть: 113548506 nikalimp.ru, 112779075 uraldoma.ru, 114661158 alymp.ru, 114137119 chinana.ru, 114491110 hvalacloud.com, 114227234 mixerekb.ru, 104606240 nikalimp.webflow.io, 55004923 школатанца154.рф, 94066050 rootster.ru, 113418282 yandex.ru/maps, 112374921 yandex.ru/maps"
+ }
+}
