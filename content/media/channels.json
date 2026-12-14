@@ -107,6 +107,11 @@
   "remote-monitoring-readiness": {
    "tg": "https://t.me/ecosystempro/5",
    "max": "off"
+  },
+  "video-analytics-on-existing-cameras": {
+   "tg": "error",
+   "tg_error": "Telegram: {\"ok\":false,\"error_code\":401,\"description\":\"Unauthorized\"}",
+   "max": "off"
   }
  }
 }
