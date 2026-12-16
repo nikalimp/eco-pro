@@ -112,6 +112,16 @@
    "tg": "error",
    "tg_error": "Telegram: {\"ok\":false,\"error_code\":401,\"description\":\"Unauthorized\"}",
    "max": "off"
+  },
+  "digital-checklists-photo-reports": {
+   "tg": "error",
+   "tg_error": "Telegram: {\"ok\":false,\"error_code\":401,\"description\":\"Unauthorized\"}",
+   "max": "off"
+  },
+  "ppe-control-video-analytics": {
+   "tg": "error",
+   "tg_error": "Telegram: {\"ok\":false,\"error_code\":401,\"description\":\"Unauthorized\"}",
+   "max": "off"
   }
  }
 }
