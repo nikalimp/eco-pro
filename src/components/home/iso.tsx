@@ -274,7 +274,7 @@ export function StepArt({ n, className = "" }: { n: number; className?: string }
       </>
     );
   } else if (n === 1) {
-    // Пилот: камеры на объекте → удалённое подключение → 14 дней мониторинга → отчёт
+    // Пилот: камеры на объекте → удалённое подключение → мониторинг (пилот 60 дней) → отчёт
     const f = proj({ x: 110, y: 50, s: 14 });
     const cal = Array.from({ length: 14 }, (_, i) => ({ x: 2.5 + (i % 7) * 0.9, y: 5.6 + Math.floor(i / 7) * 0.9, on: i < 9 }));
     body = (

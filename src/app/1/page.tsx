@@ -197,7 +197,7 @@ export default function HomeV1() {
         <DocLightboxes docs={letters} />
       </Section>
 
-      {/* 9а. Лид-магнит: бесплатный пилот на 2 недели */}
+      {/* 9а. Лид-магнит: пилот за 60 дней */}
       <Section id="pilot" className="relative overflow-hidden bg-ink text-white">
         <span className="cta-glow" aria-hidden="true" />
         <Container className="relative grid items-center gap-10 lg:grid-cols-[1.1fr_1fr]">
@@ -214,7 +214,7 @@ export default function HomeV1() {
           <div data-reveal className="border border-white/15 bg-background p-6 text-foreground sm:p-8">
             <p className="text-xl font-bold">Заявка на пилот</p>
             <p className="mb-6 mt-1 text-sm text-muted-foreground">Ответим в течение рабочего дня</p>
-            <LeadForm source="Пилот за 2 недели" submitLabel={home.pilot.submit} />
+            <LeadForm source="Пилот за 60 дней (лендинг /1)" submitLabel={home.pilot.submit} />
           </div>
         </Container>
       </Section>
