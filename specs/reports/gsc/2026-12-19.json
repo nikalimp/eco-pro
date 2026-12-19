@@ -1,0 +1,1140 @@
+{
+ "site": "sc-domain:eco-system.pro",
+ "generated": "2026-12-19T10:01:41.918Z",
+ "period": {
+  "current": [
+   "2026-11-19",
+   "2026-12-16"
+  ],
+  "previous": [
+   "2026-10-22",
+   "2026-11-18"
+  ]
+ },
+ "totals": {
+  "current": {
+   "clicks": 0,
+   "impressions": 0,
+   "ctr": 0,
+   "position": 0
+  },
+  "previous": null
+ },
+ "daily": [
+  {
+   "date": "2026-11-27",
+   "clicks": 0,
+   "impressions": 0,
+   "ctr": 0,
+   "position": 0
+  },
+  {
+   "date": "2026-11-28",
+   "clicks": 0,
+   "impressions": 0,
+   "ctr": 0,
+   "position": 0
+  },
+  {
+   "date": "2026-11-29",
+   "clicks": 0,
+   "impressions": 0,
+   "ctr": 0,
+   "position": 0
+  },
+  {
+   "date": "2026-11-30",
+   "clicks": 0,
+   "impressions": 0,
+   "ctr": 0,
+   "position": 0
+  },
+  {
+   "date": "2026-12-01",
+   "clicks": 0,
+   "impressions": 0,
+   "ctr": 0,
+   "position": 0
+  },
+  {
+   "date": "2026-12-02",
+   "clicks": 0,
+   "impressions": 0,
+   "ctr": 0,
+   "position": 0
+  },
+  {
+   "date": "2026-12-03",
+   "clicks": 0,
+   "impressions": 0,
+   "ctr": 0,
+   "position": 0
+  },
+  {
+   "date": "2026-12-04",
+   "clicks": 0,
+   "impressions": 0,
+   "ctr": 0,
+   "position": 0
+  },
+  {
+   "date": "2026-12-05",
+   "clicks": 0,
+   "impressions": 0,
+   "ctr": 0,
+   "position": 0
+  },
+  {
+   "date": "2026-12-06",
+   "clicks": 0,
+   "impressions": 0,
+   "ctr": 0,
+   "position": 0
+  },
+  {
+   "date": "2026-12-07",
+   "clicks": 0,
+   "impressions": 0,
+   "ctr": 0,
+   "position": 0
+  },
+  {
+   "date": "2026-12-08",
+   "clicks": 0,
+   "impressions": 0,
+   "ctr": 0,
+   "position": 0
+  },
+  {
+   "date": "2026-12-09",
+   "clicks": 0,
+   "impressions": 0,
+   "ctr": 0,
+   "position": 0
+  },
+  {
+   "date": "2026-12-10",
+   "clicks": 0,
+   "impressions": 0,
+   "ctr": 0,
+   "position": 0
+  },
+  {
+   "date": "2026-12-11",
+   "clicks": 0,
+   "impressions": 0,
+   "ctr": 0,
+   "position": 0
+  },
+  {
+   "date": "2026-12-12",
+   "clicks": 0,
+   "impressions": 0,
+   "ctr": 0,
+   "position": 0
+  },
+  {
+   "date": "2026-12-13",
+   "clicks": 0,
+   "impressions": 0,
+   "ctr": 0,
+   "position": 0
+  },
+  {
+   "date": "2026-12-14",
+   "clicks": 0,
+   "impressions": 0,
+   "ctr": 0,
+   "position": 0
+  },
+  {
+   "date": "2026-12-15",
+   "clicks": 0,
+   "impressions": 0,
+   "ctr": 0,
+   "position": 0
+  },
+  {
+   "date": "2026-12-16",
+   "clicks": 0,
+   "impressions": 0,
+   "ctr": 0,
+   "position": 0
+  }
+ ],
+ "pages": [],
+ "pages90": [],
+ "pagesLost": [],
+ "queries": [],
+ "pageQueries": [],
+ "devices": [],
+ "countries": [],
+ "searchAppearance": [],
+ "sitemaps": [
+  {
+   "path": "https://eco-system.pro/sitemap.xml",
+   "lastSubmitted": "2026-12-17T02:25:15.897Z",
+   "lastDownloaded": "2026-12-19T03:37:09.398Z",
+   "isPending": false,
+   "errors": "0",
+   "warnings": "0",
+   "contents": [
+    {
+     "type": "web",
+     "submitted": "73",
+     "indexed": "0"
+    }
+   ]
+  }
+ ],
+ "sitemapUrls": 73,
+ "pagesWithImpressions": 0,
+ "bySection": {
+  "/": {
+   "urls": 1,
+   "withImpressions": 0,
+   "clicks": 0,
+   "impressions": 0
+  },
+  "/services/": {
+   "urls": 6,
+   "withImpressions": 0,
+   "clicks": 0,
+   "impressions": 0
+  },
+  "/industries/": {
+   "urls": 4,
+   "withImpressions": 0,
+   "clicks": 0,
+   "impressions": 0
+  },
+  "/cases/": {
+   "urls": 14,
+   "withImpressions": 0,
+   "clicks": 0,
+   "impressions": 0
+  },
+  "/documents/": {
+   "urls": 1,
+   "withImpressions": 0,
+   "clicks": 0,
+   "impressions": 0
+  },
+  "/glossary/": {
+   "urls": 13,
+   "withImpressions": 0,
+   "clicks": 0,
+   "impressions": 0
+  },
+  "/blog/": {
+   "urls": 34,
+   "withImpressions": 0,
+   "clicks": 0,
+   "impressions": 0
+  }
+ },
+ "coverage": {
+  "URL неизвестен Google": 6,
+  "Обнаружена, не проиндексирована": 10,
+  "Страница отправлена и проиндексирована": 44
+ },
+ "inspections": [
+  {
+   "url": "https://eco-system.pro/",
+   "hasImpressions": false,
+   "verdict": "NEUTRAL",
+   "coverageState": "URL неизвестен Google",
+   "indexingState": "INDEXING_STATE_UNSPECIFIED",
+   "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
+   "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED",
+   "richResults": []
+  },
+  {
+   "url": "https://eco-system.pro/services/",
+   "hasImpressions": false,
+   "verdict": "NEUTRAL",
+   "coverageState": "Обнаружена, не проиндексирована",
+   "indexingState": "INDEXING_STATE_UNSPECIFIED",
+   "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
+   "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED",
+   "crawledAs": "CRAWLING_USER_AGENT_UNSPECIFIED",
+   "richResults": []
+  },
+  {
+   "url": "https://eco-system.pro/industries/",
+   "hasImpressions": false,
+   "verdict": "PASS",
+   "coverageState": "Страница отправлена и проиндексирована",
+   "indexingState": "INDEXING_ALLOWED",
+   "robotsTxtState": "ALLOWED",
+   "pageFetchState": "SUCCESSFUL",
+   "lastCrawlTime": "2026-12-17T06:07:56Z",
+   "googleCanonical": "https://eco-system.pro/industries/",
+   "userCanonical": "https://eco-system.pro/industries/",
+   "crawledAs": "MOBILE",
+   "richResults": []
+  },
+  {
+   "url": "https://eco-system.pro/cases/",
+   "hasImpressions": false,
+   "verdict": "PASS",
+   "coverageState": "Страница отправлена и проиндексирована",
+   "indexingState": "INDEXING_ALLOWED",
+   "robotsTxtState": "ALLOWED",
+   "pageFetchState": "SUCCESSFUL",
+   "lastCrawlTime": "2026-12-17T05:52:56Z",
+   "googleCanonical": "https://eco-system.pro/cases/",
+   "userCanonical": "https://eco-system.pro/cases/",
+   "crawledAs": "MOBILE",
+   "richResults": []
+  },
+  {
+   "url": "https://eco-system.pro/documents/",
+   "hasImpressions": false,
+   "verdict": "PASS",
+   "coverageState": "Страница отправлена и проиндексирована",
+   "indexingState": "INDEXING_ALLOWED",
+   "robotsTxtState": "ALLOWED",
+   "pageFetchState": "SUCCESSFUL",
+   "lastCrawlTime": "2026-12-17T06:04:47Z",
+   "googleCanonical": "https://eco-system.pro/documents/",
+   "userCanonical": "https://eco-system.pro/documents/",
+   "crawledAs": "MOBILE",
+   "richResults": []
+  },
+  {
+   "url": "https://eco-system.pro/glossary/",
+   "hasImpressions": false,
+   "verdict": "PASS",
+   "coverageState": "Страница отправлена и проиндексирована",
+   "indexingState": "INDEXING_ALLOWED",
+   "robotsTxtState": "ALLOWED",
+   "pageFetchState": "SUCCESSFUL",
+   "lastCrawlTime": "2026-12-17T05:30:54Z",
+   "googleCanonical": "https://eco-system.pro/glossary/",
+   "userCanonical": "https://eco-system.pro/glossary/",
+   "crawledAs": "MOBILE",
+   "richResults": []
+  },
+  {
+   "url": "https://eco-system.pro/blog/",
+   "hasImpressions": false,
+   "verdict": "PASS",
+   "coverageState": "Страница отправлена и проиндексирована",
+   "indexingState": "INDEXING_ALLOWED",
+   "robotsTxtState": "ALLOWED",
+   "pageFetchState": "SUCCESSFUL",
+   "lastCrawlTime": "2026-12-17T03:12:11Z",
+   "googleCanonical": "https://eco-system.pro/blog/",
+   "userCanonical": "https://eco-system.pro/blog/",
+   "crawledAs": "MOBILE",
+   "richResults": []
+  },
+  {
+   "url": "https://eco-system.pro/services/situation-center/",
+   "hasImpressions": false,
+   "verdict": "NEUTRAL",
+   "coverageState": "Обнаружена, не проиндексирована",
+   "indexingState": "INDEXING_STATE_UNSPECIFIED",
+   "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
+   "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED",
+   "crawledAs": "CRAWLING_USER_AGENT_UNSPECIFIED",
+   "richResults": []
+  },
+  {
+   "url": "https://eco-system.pro/industries/retail/",
+   "hasImpressions": false,
+   "verdict": "NEUTRAL",
+   "coverageState": "Обнаружена, не проиндексирована",
+   "indexingState": "INDEXING_STATE_UNSPECIFIED",
+   "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
+   "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED",
+   "crawledAs": "CRAWLING_USER_AGENT_UNSPECIFIED",
+   "richResults": []
+  },
+  {
+   "url": "https://eco-system.pro/cases/face-recognition/",
+   "hasImpressions": false,
+   "verdict": "PASS",
+   "coverageState": "Страница отправлена и проиндексирована",
+   "indexingState": "INDEXING_ALLOWED",
+   "robotsTxtState": "ALLOWED",
+   "pageFetchState": "SUCCESSFUL",
+   "lastCrawlTime": "2026-12-17T03:30:47Z",
+   "googleCanonical": "https://eco-system.pro/cases/face-recognition/",
+   "userCanonical": "https://eco-system.pro/cases/face-recognition/",
+   "crawledAs": "MOBILE",
+   "richResults": [
+    "Строки навигации"
+   ],
+   "richVerdict": "PASS"
+  },
+  {
+   "url": "https://eco-system.pro/glossary/situacionnyy-centr/",
+   "hasImpressions": false,
+   "verdict": "PASS",
+   "coverageState": "Страница отправлена и проиндексирована",
+   "indexingState": "INDEXING_ALLOWED",
+   "robotsTxtState": "ALLOWED",
+   "pageFetchState": "SUCCESSFUL",
+   "lastCrawlTime": "2026-12-17T06:13:43Z",
+   "googleCanonical": "https://eco-system.pro/glossary/situacionnyy-centr/",
+   "userCanonical": "https://eco-system.pro/glossary/situacionnyy-centr/",
+   "crawledAs": "MOBILE",
+   "richResults": [
+    "Строки навигации"
+   ],
+   "richVerdict": "PASS"
+  },
+  {
+   "url": "https://eco-system.pro/blog/preparing-cameras-for-computer-vision/",
+   "hasImpressions": false,
+   "verdict": "NEUTRAL",
+   "coverageState": "URL неизвестен Google",
+   "indexingState": "INDEXING_STATE_UNSPECIFIED",
+   "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
+   "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED",
+   "richResults": []
+  },
+  {
+   "url": "https://eco-system.pro/services/video-analytics-ai/",
+   "hasImpressions": false,
+   "verdict": "NEUTRAL",
+   "coverageState": "Обнаружена, не проиндексирована",
+   "indexingState": "INDEXING_STATE_UNSPECIFIED",
+   "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
+   "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED",
+   "crawledAs": "CRAWLING_USER_AGENT_UNSPECIFIED",
+   "richResults": []
+  },
+  {
+   "url": "https://eco-system.pro/industries/horeca/",
+   "hasImpressions": false,
+   "verdict": "NEUTRAL",
+   "coverageState": "Обнаружена, не проиндексирована",
+   "indexingState": "INDEXING_STATE_UNSPECIFIED",
+   "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
+   "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED",
+   "crawledAs": "CRAWLING_USER_AGENT_UNSPECIFIED",
+   "richResults": []
+  },
+  {
+   "url": "https://eco-system.pro/cases/empty-shelves/",
+   "hasImpressions": false,
+   "verdict": "NEUTRAL",
+   "coverageState": "URL неизвестен Google",
+   "indexingState": "INDEXING_STATE_UNSPECIFIED",
+   "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
+   "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED",
+   "richResults": []
+  },
+  {
+   "url": "https://eco-system.pro/glossary/centr-pravdy/",
+   "hasImpressions": false,
+   "verdict": "PASS",
+   "coverageState": "Страница отправлена и проиндексирована",
+   "indexingState": "INDEXING_ALLOWED",
+   "robotsTxtState": "ALLOWED",
+   "pageFetchState": "SUCCESSFUL",
+   "lastCrawlTime": "2026-12-17T04:45:47Z",
+   "googleCanonical": "https://eco-system.pro/glossary/centr-pravdy/",
+   "userCanonical": "https://eco-system.pro/glossary/centr-pravdy/",
+   "crawledAs": "MOBILE",
+   "richResults": [
+    "Строки навигации"
+   ],
+   "richVerdict": "PASS"
+  },
+  {
+   "url": "https://eco-system.pro/blog/computer-vision-and-operator/",
+   "hasImpressions": false,
+   "verdict": "NEUTRAL",
+   "coverageState": "URL неизвестен Google",
+   "indexingState": "INDEXING_STATE_UNSPECIFIED",
+   "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
+   "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED",
+   "richResults": []
+  },
+  {
+   "url": "https://eco-system.pro/services/digital-checklists/",
+   "hasImpressions": false,
+   "verdict": "NEUTRAL",
+   "coverageState": "URL неизвестен Google",
+   "indexingState": "INDEXING_STATE_UNSPECIFIED",
+   "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
+   "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED",
+   "richResults": []
+  },
+  {
+   "url": "https://eco-system.pro/industries/manufacturing-logistics/",
+   "hasImpressions": false,
+   "verdict": "NEUTRAL",
+   "coverageState": "URL неизвестен Google",
+   "indexingState": "INDEXING_STATE_UNSPECIFIED",
+   "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
+   "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED",
+   "richResults": []
+  },
+  {
+   "url": "https://eco-system.pro/cases/checkout-queues/",
+   "hasImpressions": false,
+   "verdict": "PASS",
+   "coverageState": "Страница отправлена и проиндексирована",
+   "indexingState": "INDEXING_ALLOWED",
+   "robotsTxtState": "ALLOWED",
+   "pageFetchState": "SUCCESSFUL",
+   "lastCrawlTime": "2026-12-17T21:54:22Z",
+   "googleCanonical": "https://eco-system.pro/cases/checkout-queues/",
+   "userCanonical": "https://eco-system.pro/cases/checkout-queues/",
+   "crawledAs": "MOBILE",
+   "richResults": [
+    "Строки навигации"
+   ],
+   "richVerdict": "PASS"
+  },
+  {
+   "url": "https://eco-system.pro/glossary/vorovstvo-vlasti/",
+   "hasImpressions": false,
+   "verdict": "PASS",
+   "coverageState": "Страница отправлена и проиндексирована",
+   "indexingState": "INDEXING_ALLOWED",
+   "robotsTxtState": "ALLOWED",
+   "pageFetchState": "SUCCESSFUL",
+   "lastCrawlTime": "2026-12-17T05:59:01Z",
+   "googleCanonical": "https://eco-system.pro/glossary/vorovstvo-vlasti/",
+   "userCanonical": "https://eco-system.pro/glossary/vorovstvo-vlasti/",
+   "crawledAs": "MOBILE",
+   "richResults": [
+    "Строки навигации"
+   ],
+   "richVerdict": "PASS"
+  },
+  {
+   "url": "https://eco-system.pro/blog/digital-checklists-photo-reports/",
+   "hasImpressions": false,
+   "verdict": "PASS",
+   "coverageState": "Страница отправлена и проиндексирована",
+   "indexingState": "INDEXING_ALLOWED",
+   "robotsTxtState": "ALLOWED",
+   "pageFetchState": "SUCCESSFUL",
+   "lastCrawlTime": "2026-12-17T06:57:28Z",
+   "googleCanonical": "https://eco-system.pro/blog/digital-checklists-photo-reports/",
+   "userCanonical": "https://eco-system.pro/blog/digital-checklists-photo-reports/",
+   "crawledAs": "MOBILE",
+   "richResults": [
+    "Строки навигации"
+   ],
+   "richVerdict": "PASS"
+  },
+  {
+   "url": "https://eco-system.pro/services/incident-analytics/",
+   "hasImpressions": false,
+   "verdict": "PASS",
+   "coverageState": "Страница отправлена и проиндексирована",
+   "indexingState": "INDEXING_ALLOWED",
+   "robotsTxtState": "ALLOWED",
+   "pageFetchState": "SUCCESSFUL",
+   "lastCrawlTime": "2026-12-17T18:38:54Z",
+   "googleCanonical": "https://eco-system.pro/services/incident-analytics/",
+   "userCanonical": "https://eco-system.pro/services/incident-analytics/",
+   "crawledAs": "MOBILE",
+   "richResults": []
+  },
+  {
+   "url": "https://eco-system.pro/cases/safety-rules/",
+   "hasImpressions": false,
+   "verdict": "PASS",
+   "coverageState": "Страница отправлена и проиндексирована",
+   "indexingState": "INDEXING_ALLOWED",
+   "robotsTxtState": "ALLOWED",
+   "pageFetchState": "SUCCESSFUL",
+   "lastCrawlTime": "2026-12-17T06:00:29Z",
+   "googleCanonical": "https://eco-system.pro/cases/safety-rules/",
+   "userCanonical": "https://eco-system.pro/cases/safety-rules/",
+   "crawledAs": "MOBILE",
+   "richResults": [
+    "Строки навигации"
+   ],
+   "richVerdict": "PASS"
+  },
+  {
+   "url": "https://eco-system.pro/glossary/lestnica-vorovstva-vlasti/",
+   "hasImpressions": false,
+   "verdict": "PASS",
+   "coverageState": "Страница отправлена и проиндексирована",
+   "indexingState": "INDEXING_ALLOWED",
+   "robotsTxtState": "ALLOWED",
+   "pageFetchState": "SUCCESSFUL",
+   "lastCrawlTime": "2026-12-17T06:49:15Z",
+   "googleCanonical": "https://eco-system.pro/glossary/lestnica-vorovstva-vlasti/",
+   "userCanonical": "https://eco-system.pro/glossary/lestnica-vorovstva-vlasti/",
+   "crawledAs": "MOBILE",
+   "richResults": [
+    "Строки навигации"
+   ],
+   "richVerdict": "PASS"
+  },
+  {
+   "url": "https://eco-system.pro/blog/ppe-control-video-analytics/",
+   "hasImpressions": false,
+   "verdict": "PASS",
+   "coverageState": "Страница отправлена и проиндексирована",
+   "indexingState": "INDEXING_ALLOWED",
+   "robotsTxtState": "ALLOWED",
+   "pageFetchState": "SUCCESSFUL",
+   "lastCrawlTime": "2026-12-17T06:37:28Z",
+   "googleCanonical": "https://eco-system.pro/blog/ppe-control-video-analytics/",
+   "userCanonical": "https://eco-system.pro/blog/ppe-control-video-analytics/",
+   "crawledAs": "MOBILE",
+   "richResults": [
+    "Строки навигации"
+   ],
+   "richVerdict": "PASS"
+  },
+  {
+   "url": "https://eco-system.pro/services/security-systems/",
+   "hasImpressions": false,
+   "verdict": "PASS",
+   "coverageState": "Страница отправлена и проиндексирована",
+   "indexingState": "INDEXING_ALLOWED",
+   "robotsTxtState": "ALLOWED",
+   "pageFetchState": "SUCCESSFUL",
+   "lastCrawlTime": "2026-12-17T03:48:19Z",
+   "googleCanonical": "https://eco-system.pro/services/security-systems/",
+   "userCanonical": "https://eco-system.pro/services/security-systems/",
+   "crawledAs": "MOBILE",
+   "richResults": []
+  },
+  {
+   "url": "https://eco-system.pro/cases/quiet-sabotage/",
+   "hasImpressions": false,
+   "verdict": "PASS",
+   "coverageState": "Страница отправлена и проиндексирована",
+   "indexingState": "INDEXING_ALLOWED",
+   "robotsTxtState": "ALLOWED",
+   "pageFetchState": "SUCCESSFUL",
+   "lastCrawlTime": "2026-12-17T03:38:28Z",
+   "googleCanonical": "https://eco-system.pro/cases/quiet-sabotage/",
+   "userCanonical": "https://eco-system.pro/cases/quiet-sabotage/",
+   "crawledAs": "MOBILE",
+   "richResults": [
+    "Строки навигации"
+   ],
+   "richVerdict": "PASS"
+  },
+  {
+   "url": "https://eco-system.pro/glossary/upravlyaemost/",
+   "hasImpressions": false,
+   "verdict": "PASS",
+   "coverageState": "Страница отправлена и проиндексирована",
+   "indexingState": "INDEXING_ALLOWED",
+   "robotsTxtState": "ALLOWED",
+   "pageFetchState": "SUCCESSFUL",
+   "lastCrawlTime": "2026-12-17T05:54:24Z",
+   "googleCanonical": "https://eco-system.pro/glossary/upravlyaemost/",
+   "userCanonical": "https://eco-system.pro/glossary/upravlyaemost/",
+   "crawledAs": "MOBILE",
+   "richResults": [
+    "Строки навигации"
+   ],
+   "richVerdict": "PASS"
+  },
+  {
+   "url": "https://eco-system.pro/blog/video-analytics-on-existing-cameras/",
+   "hasImpressions": false,
+   "verdict": "PASS",
+   "coverageState": "Страница отправлена и проиндексирована",
+   "indexingState": "INDEXING_ALLOWED",
+   "robotsTxtState": "ALLOWED",
+   "pageFetchState": "SUCCESSFUL",
+   "lastCrawlTime": "2026-12-17T07:07:29Z",
+   "googleCanonical": "https://eco-system.pro/blog/video-analytics-on-existing-cameras/",
+   "userCanonical": "https://eco-system.pro/blog/video-analytics-on-existing-cameras/",
+   "crawledAs": "MOBILE",
+   "richResults": [
+    "Строки навигации"
+   ],
+   "richVerdict": "PASS"
+  },
+  {
+   "url": "https://eco-system.pro/cases/logistics-team-revolt/",
+   "hasImpressions": false,
+   "verdict": "PASS",
+   "coverageState": "Страница отправлена и проиндексирована",
+   "indexingState": "INDEXING_ALLOWED",
+   "robotsTxtState": "ALLOWED",
+   "pageFetchState": "SUCCESSFUL",
+   "lastCrawlTime": "2026-12-17T03:03:25Z",
+   "googleCanonical": "https://eco-system.pro/cases/logistics-team-revolt/",
+   "userCanonical": "https://eco-system.pro/cases/logistics-team-revolt/",
+   "crawledAs": "MOBILE",
+   "richResults": [
+    "Строки навигации"
+   ],
+   "richVerdict": "PASS"
+  },
+  {
+   "url": "https://eco-system.pro/glossary/indeks-upravlyaemosti-ceo/",
+   "hasImpressions": false,
+   "verdict": "PASS",
+   "coverageState": "Страница отправлена и проиндексирована",
+   "indexingState": "INDEXING_ALLOWED",
+   "robotsTxtState": "ALLOWED",
+   "pageFetchState": "SUCCESSFUL",
+   "lastCrawlTime": "2026-12-17T06:46:24Z",
+   "googleCanonical": "https://eco-system.pro/glossary/indeks-upravlyaemosti-ceo/",
+   "userCanonical": "https://eco-system.pro/glossary/indeks-upravlyaemosti-ceo/",
+   "crawledAs": "MOBILE",
+   "richResults": [
+    "Строки навигации"
+   ],
+   "richVerdict": "PASS"
+  },
+  {
+   "url": "https://eco-system.pro/blog/remote-monitoring-readiness/",
+   "hasImpressions": false,
+   "verdict": "PASS",
+   "coverageState": "Страница отправлена и проиндексирована",
+   "indexingState": "INDEXING_ALLOWED",
+   "robotsTxtState": "ALLOWED",
+   "pageFetchState": "SUCCESSFUL",
+   "lastCrawlTime": "2026-12-17T03:29:43Z",
+   "googleCanonical": "https://eco-system.pro/blog/remote-monitoring-readiness/",
+   "userCanonical": "https://eco-system.pro/blog/remote-monitoring-readiness/",
+   "crawledAs": "MOBILE",
+   "richResults": [
+    "Строки навигации"
+   ],
+   "richVerdict": "PASS"
+  },
+  {
+   "url": "https://eco-system.pro/cases/horeca-service/",
+   "hasImpressions": false,
+   "verdict": "PASS",
+   "coverageState": "Страница отправлена и проиндексирована",
+   "indexingState": "INDEXING_ALLOWED",
+   "robotsTxtState": "ALLOWED",
+   "pageFetchState": "SUCCESSFUL",
+   "lastCrawlTime": "2026-12-17T03:39:36Z",
+   "googleCanonical": "https://eco-system.pro/cases/horeca-service/",
+   "userCanonical": "https://eco-system.pro/cases/horeca-service/",
+   "crawledAs": "MOBILE",
+   "richResults": [
+    "Строки навигации"
+   ],
+   "richVerdict": "PASS"
+  },
+  {
+   "url": "https://eco-system.pro/glossary/effekt-nablyudatelya/",
+   "hasImpressions": false,
+   "verdict": "NEUTRAL",
+   "coverageState": "Обнаружена, не проиндексирована",
+   "indexingState": "INDEXING_STATE_UNSPECIFIED",
+   "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
+   "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED",
+   "crawledAs": "CRAWLING_USER_AGENT_UNSPECIFIED",
+   "richResults": []
+  },
+  {
+   "url": "https://eco-system.pro/blog/independent-control-resistance/",
+   "hasImpressions": false,
+   "verdict": "PASS",
+   "coverageState": "Страница отправлена и проиндексирована",
+   "indexingState": "INDEXING_ALLOWED",
+   "robotsTxtState": "ALLOWED",
+   "pageFetchState": "SUCCESSFUL",
+   "lastCrawlTime": "2026-12-17T06:52:11Z",
+   "googleCanonical": "https://eco-system.pro/blog/independent-control-resistance/",
+   "userCanonical": "https://eco-system.pro/blog/independent-control-resistance/",
+   "crawledAs": "MOBILE",
+   "richResults": [
+    "Строки навигации"
+   ],
+   "richVerdict": "PASS"
+  },
+  {
+   "url": "https://eco-system.pro/cases/optimization-plan-leak/",
+   "hasImpressions": false,
+   "verdict": "NEUTRAL",
+   "coverageState": "Обнаружена, не проиндексирована",
+   "indexingState": "INDEXING_STATE_UNSPECIFIED",
+   "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
+   "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED",
+   "crawledAs": "CRAWLING_USER_AGENT_UNSPECIFIED",
+   "richResults": []
+  },
+  {
+   "url": "https://eco-system.pro/glossary/znaniya-resurs-vlasti/",
+   "hasImpressions": false,
+   "verdict": "PASS",
+   "coverageState": "Страница отправлена и проиндексирована",
+   "indexingState": "INDEXING_ALLOWED",
+   "robotsTxtState": "ALLOWED",
+   "pageFetchState": "SUCCESSFUL",
+   "lastCrawlTime": "2026-12-17T22:21:11Z",
+   "googleCanonical": "https://eco-system.pro/glossary/znaniya-resurs-vlasti/",
+   "userCanonical": "https://eco-system.pro/glossary/znaniya-resurs-vlasti/",
+   "crawledAs": "MOBILE",
+   "richResults": [
+    "Строки навигации"
+   ],
+   "richVerdict": "PASS"
+  },
+  {
+   "url": "https://eco-system.pro/blog/in-house-situation-center-or-service/",
+   "hasImpressions": false,
+   "verdict": "PASS",
+   "coverageState": "Страница отправлена и проиндексирована",
+   "indexingState": "INDEXING_ALLOWED",
+   "robotsTxtState": "ALLOWED",
+   "pageFetchState": "SUCCESSFUL",
+   "lastCrawlTime": "2026-12-17T07:09:12Z",
+   "googleCanonical": "https://eco-system.pro/blog/in-house-situation-center-or-service/",
+   "userCanonical": "https://eco-system.pro/blog/in-house-situation-center-or-service/",
+   "crawledAs": "MOBILE",
+   "richResults": [
+    "Строки навигации"
+   ],
+   "richVerdict": "PASS"
+  },
+  {
+   "url": "https://eco-system.pro/cases/regional-directors-revolt/",
+   "hasImpressions": false,
+   "verdict": "PASS",
+   "coverageState": "Страница отправлена и проиндексирована",
+   "indexingState": "INDEXING_ALLOWED",
+   "robotsTxtState": "ALLOWED",
+   "pageFetchState": "SUCCESSFUL",
+   "lastCrawlTime": "2026-12-17T02:54:37Z",
+   "googleCanonical": "https://eco-system.pro/cases/regional-directors-revolt/",
+   "userCanonical": "https://eco-system.pro/cases/regional-directors-revolt/",
+   "crawledAs": "MOBILE",
+   "richResults": [
+    "Строки навигации"
+   ],
+   "richVerdict": "PASS"
+  },
+  {
+   "url": "https://eco-system.pro/glossary/novaya-sb/",
+   "hasImpressions": false,
+   "verdict": "PASS",
+   "coverageState": "Страница отправлена и проиндексирована",
+   "indexingState": "INDEXING_ALLOWED",
+   "robotsTxtState": "ALLOWED",
+   "pageFetchState": "SUCCESSFUL",
+   "lastCrawlTime": "2026-12-17T05:40:34Z",
+   "googleCanonical": "https://eco-system.pro/glossary/novaya-sb/",
+   "userCanonical": "https://eco-system.pro/glossary/novaya-sb/",
+   "crawledAs": "MOBILE",
+   "richResults": [
+    "Строки навигации"
+   ],
+   "richVerdict": "PASS"
+  },
+  {
+   "url": "https://eco-system.pro/blog/checkout-queues-breakdown/",
+   "hasImpressions": false,
+   "verdict": "PASS",
+   "coverageState": "Страница отправлена и проиндексирована",
+   "indexingState": "INDEXING_ALLOWED",
+   "robotsTxtState": "ALLOWED",
+   "pageFetchState": "SUCCESSFUL",
+   "lastCrawlTime": "2026-12-17T06:34:24Z",
+   "googleCanonical": "https://eco-system.pro/blog/checkout-queues-breakdown/",
+   "userCanonical": "https://eco-system.pro/blog/checkout-queues-breakdown/",
+   "crawledAs": "MOBILE",
+   "richResults": [
+    "Строки навигации"
+   ],
+   "richVerdict": "PASS"
+  },
+  {
+   "url": "https://eco-system.pro/cases/shadow-logistics-scheme/",
+   "hasImpressions": false,
+   "verdict": "PASS",
+   "coverageState": "Страница отправлена и проиндексирована",
+   "indexingState": "INDEXING_ALLOWED",
+   "robotsTxtState": "ALLOWED",
+   "pageFetchState": "SUCCESSFUL",
+   "lastCrawlTime": "2026-12-17T06:25:32Z",
+   "googleCanonical": "https://eco-system.pro/cases/shadow-logistics-scheme/",
+   "userCanonical": "https://eco-system.pro/cases/shadow-logistics-scheme/",
+   "crawledAs": "MOBILE",
+   "richResults": [
+    "Строки навигации"
+   ],
+   "richVerdict": "PASS"
+  },
+  {
+   "url": "https://eco-system.pro/glossary/roi-situacionnogo-centra/",
+   "hasImpressions": false,
+   "verdict": "PASS",
+   "coverageState": "Страница отправлена и проиндексирована",
+   "indexingState": "INDEXING_ALLOWED",
+   "robotsTxtState": "ALLOWED",
+   "pageFetchState": "SUCCESSFUL",
+   "lastCrawlTime": "2026-12-17T06:40:26Z",
+   "googleCanonical": "https://eco-system.pro/glossary/roi-situacionnogo-centra/",
+   "userCanonical": "https://eco-system.pro/glossary/roi-situacionnogo-centra/",
+   "crawledAs": "MOBILE",
+   "richResults": [
+    "Строки навигации"
+   ],
+   "richVerdict": "PASS"
+  },
+  {
+   "url": "https://eco-system.pro/blog/how-to-reduce-store-losses/",
+   "hasImpressions": false,
+   "verdict": "PASS",
+   "coverageState": "Страница отправлена и проиндексирована",
+   "indexingState": "INDEXING_ALLOWED",
+   "robotsTxtState": "ALLOWED",
+   "pageFetchState": "SUCCESSFUL",
+   "lastCrawlTime": "2026-12-17T04:04:36Z",
+   "googleCanonical": "https://eco-system.pro/blog/how-to-reduce-store-losses/",
+   "userCanonical": "https://eco-system.pro/blog/how-to-reduce-store-losses/",
+   "crawledAs": "MOBILE",
+   "richResults": [
+    "Строки навигации"
+   ],
+   "richVerdict": "PASS"
+  },
+  {
+   "url": "https://eco-system.pro/cases/abnormal-stock-buildup/",
+   "hasImpressions": false,
+   "verdict": "PASS",
+   "coverageState": "Страница отправлена и проиндексирована",
+   "indexingState": "INDEXING_ALLOWED",
+   "robotsTxtState": "ALLOWED",
+   "pageFetchState": "SUCCESSFUL",
+   "lastCrawlTime": "2026-12-17T04:07:29Z",
+   "googleCanonical": "https://eco-system.pro/cases/abnormal-stock-buildup/",
+   "userCanonical": "https://eco-system.pro/cases/abnormal-stock-buildup/",
+   "crawledAs": "MOBILE",
+   "richResults": [
+    "Строки навигации"
+   ],
+   "richVerdict": "PASS"
+  },
+  {
+   "url": "https://eco-system.pro/glossary/pilot/",
+   "hasImpressions": false,
+   "verdict": "NEUTRAL",
+   "coverageState": "Обнаружена, не проиндексирована",
+   "indexingState": "INDEXING_STATE_UNSPECIFIED",
+   "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
+   "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED",
+   "crawledAs": "CRAWLING_USER_AGENT_UNSPECIFIED",
+   "richResults": []
+  },
+  {
+   "url": "https://eco-system.pro/blog/managing-an-illusion/",
+   "hasImpressions": false,
+   "verdict": "PASS",
+   "coverageState": "Страница отправлена и проиндексирована",
+   "indexingState": "INDEXING_ALLOWED",
+   "robotsTxtState": "ALLOWED",
+   "pageFetchState": "SUCCESSFUL",
+   "lastCrawlTime": "2026-12-17T03:22:02Z",
+   "googleCanonical": "https://eco-system.pro/blog/managing-an-illusion/",
+   "userCanonical": "https://eco-system.pro/blog/managing-an-illusion/",
+   "crawledAs": "MOBILE",
+   "richResults": [
+    "Строки навигации"
+   ],
+   "richVerdict": "PASS"
+  },
+  {
+   "url": "https://eco-system.pro/cases/open-warehouse-door/",
+   "hasImpressions": false,
+   "verdict": "PASS",
+   "coverageState": "Страница отправлена и проиндексирована",
+   "indexingState": "INDEXING_ALLOWED",
+   "robotsTxtState": "ALLOWED",
+   "pageFetchState": "SUCCESSFUL",
+   "lastCrawlTime": "2026-12-17T06:10:42Z",
+   "googleCanonical": "https://eco-system.pro/cases/open-warehouse-door/",
+   "userCanonical": "https://eco-system.pro/cases/open-warehouse-door/",
+   "crawledAs": "MOBILE",
+   "richResults": [
+    "Строки навигации"
+   ],
+   "richVerdict": "PASS"
+  },
+  {
+   "url": "https://eco-system.pro/glossary/kontur-reakcii/",
+   "hasImpressions": false,
+   "verdict": "PASS",
+   "coverageState": "Страница отправлена и проиндексирована",
+   "indexingState": "INDEXING_ALLOWED",
+   "robotsTxtState": "ALLOWED",
+   "pageFetchState": "SUCCESSFUL",
+   "lastCrawlTime": "2026-12-17T05:55:55Z",
+   "googleCanonical": "https://eco-system.pro/glossary/kontur-reakcii/",
+   "userCanonical": "https://eco-system.pro/glossary/kontur-reakcii/",
+   "crawledAs": "MOBILE",
+   "richResults": [
+    "Строки навигации"
+   ],
+   "richVerdict": "PASS"
+  },
+  {
+   "url": "https://eco-system.pro/blog/knowledge-resource-of-power/",
+   "hasImpressions": false,
+   "verdict": "PASS",
+   "coverageState": "Страница отправлена и проиндексирована",
+   "indexingState": "INDEXING_ALLOWED",
+   "robotsTxtState": "ALLOWED",
+   "pageFetchState": "SUCCESSFUL",
+   "lastCrawlTime": "2026-12-17T05:04:57Z",
+   "googleCanonical": "https://eco-system.pro/blog/knowledge-resource-of-power/",
+   "userCanonical": "https://eco-system.pro/blog/knowledge-resource-of-power/",
+   "crawledAs": "MOBILE",
+   "richResults": [
+    "Строки навигации"
+   ],
+   "richVerdict": "PASS"
+  },
+  {
+   "url": "https://eco-system.pro/cases/fake-returns/",
+   "hasImpressions": false,
+   "verdict": "NEUTRAL",
+   "coverageState": "Обнаружена, не проиндексирована",
+   "indexingState": "INDEXING_STATE_UNSPECIFIED",
+   "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
+   "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED",
+   "crawledAs": "CRAWLING_USER_AGENT_UNSPECIFIED",
+   "richResults": []
+  },
+  {
+   "url": "https://eco-system.pro/blog/observer-effect/",
+   "hasImpressions": false,
+   "verdict": "PASS",
+   "coverageState": "Страница отправлена и проиндексирована",
+   "indexingState": "INDEXING_ALLOWED",
+   "robotsTxtState": "ALLOWED",
+   "pageFetchState": "SUCCESSFUL",
+   "lastCrawlTime": "2026-12-17T05:24:11Z",
+   "googleCanonical": "https://eco-system.pro/blog/observer-effect/",
+   "userCanonical": "https://eco-system.pro/blog/observer-effect/",
+   "crawledAs": "MOBILE",
+   "richResults": [
+    "Строки навигации"
+   ],
+   "richVerdict": "PASS"
+  },
+  {
+   "url": "https://eco-system.pro/blog/situation-center-roi/",
+   "hasImpressions": false,
+   "verdict": "PASS",
+   "coverageState": "Страница отправлена и проиндексирована",
+   "indexingState": "INDEXING_ALLOWED",
+   "robotsTxtState": "ALLOWED",
+   "pageFetchState": "SUCCESSFUL",
+   "lastCrawlTime": "2026-12-17T04:23:46Z",
+   "googleCanonical": "https://eco-system.pro/blog/situation-center-roi/",
+   "userCanonical": "https://eco-system.pro/blog/situation-center-roi/",
+   "crawledAs": "MOBILE",
+   "richResults": [
+    "Строки навигации"
+   ],
+   "richVerdict": "PASS"
+  },
+  {
+   "url": "https://eco-system.pro/blog/situation-center-pilot/",
+   "hasImpressions": false,
+   "verdict": "PASS",
+   "coverageState": "Страница отправлена и проиндексирована",
+   "indexingState": "INDEXING_ALLOWED",
+   "robotsTxtState": "ALLOWED",
+   "pageFetchState": "SUCCESSFUL",
+   "lastCrawlTime": "2026-12-17T06:19:36Z",
+   "googleCanonical": "https://eco-system.pro/blog/situation-center-pilot/",
+   "userCanonical": "https://eco-system.pro/blog/situation-center-pilot/",
+   "crawledAs": "MOBILE",
+   "richResults": [
+    "Строки навигации"
+   ],
+   "richVerdict": "PASS"
+  },
+  {
+   "url": "https://eco-system.pro/blog/ceo-manageability-index/",
+   "hasImpressions": false,
+   "verdict": "PASS",
+   "coverageState": "Страница отправлена и проиндексирована",
+   "indexingState": "INDEXING_ALLOWED",
+   "robotsTxtState": "ALLOWED",
+   "pageFetchState": "SUCCESSFUL",
+   "lastCrawlTime": "2026-12-17T06:22:43Z",
+   "googleCanonical": "https://eco-system.pro/blog/ceo-manageability-index/",
+   "userCanonical": "https://eco-system.pro/blog/ceo-manageability-index/",
+   "crawledAs": "MOBILE",
+   "richResults": [
+    "Строки навигации"
+   ],
+   "richVerdict": "PASS"
+  },
+  {
+   "url": "https://eco-system.pro/blog/small-violation-management-defect/",
+   "hasImpressions": false,
+   "verdict": "PASS",
+   "coverageState": "Страница отправлена и проиндексирована",
+   "indexingState": "INDEXING_ALLOWED",
+   "robotsTxtState": "ALLOWED",
+   "pageFetchState": "SUCCESSFUL",
+   "lastCrawlTime": "2026-12-17T07:00:27Z",
+   "googleCanonical": "https://eco-system.pro/blog/small-violation-management-defect/",
+   "userCanonical": "https://eco-system.pro/blog/small-violation-management-defect/",
+   "crawledAs": "MOBILE",
+   "richResults": [
+    "Строки навигации"
+   ],
+   "richVerdict": "PASS"
+  },
+  {
+   "url": "https://eco-system.pro/blog/new-security-service/",
+   "hasImpressions": false,
+   "verdict": "PASS",
+   "coverageState": "Страница отправлена и проиндексирована",
+   "indexingState": "INDEXING_ALLOWED",
+   "robotsTxtState": "ALLOWED",
+   "pageFetchState": "SUCCESSFUL",
+   "lastCrawlTime": "2026-12-17T06:01:58Z",
+   "googleCanonical": "https://eco-system.pro/blog/new-security-service/",
+   "userCanonical": "https://eco-system.pro/blog/new-security-service/",
+   "crawledAs": "MOBILE",
+   "richResults": [
+    "Строки навигации"
+   ],
+   "richVerdict": "PASS"
+  },
+  {
+   "url": "https://eco-system.pro/blog/regional-directors-revolt-breakdown/",
+   "hasImpressions": false,
+   "verdict": "NEUTRAL",
+   "coverageState": "Обнаружена, не проиндексирована",
+   "indexingState": "INDEXING_STATE_UNSPECIFIED",
+   "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
+   "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED",
+   "crawledAs": "CRAWLING_USER_AGENT_UNSPECIFIED",
+   "richResults": []
+  },
+  {
+   "url": "https://eco-system.pro/blog/power-theft/",
+   "hasImpressions": false,
+   "verdict": "PASS",
+   "coverageState": "Страница отправлена и проиндексирована",
+   "indexingState": "INDEXING_ALLOWED",
+   "robotsTxtState": "ALLOWED",
+   "pageFetchState": "SUCCESSFUL",
+   "lastCrawlTime": "2026-12-17T04:42:57Z",
+   "googleCanonical": "https://eco-system.pro/blog/power-theft/",
+   "userCanonical": "https://eco-system.pro/blog/power-theft/",
+   "crawledAs": "MOBILE",
+   "richResults": [
+    "Строки навигации"
+   ],
+   "richVerdict": "PASS"
+  }
+ ]
+}
