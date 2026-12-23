@@ -55,6 +55,24 @@ $labels = ['zadacha' => 'Задача', 'obekty' => 'Объектов', 'napravl
 $answers = [];
 foreach ($labels as $k => $l) { if (!empty($_POST[$k])) { $answers[] = "$l: " . $clean($_POST[$k]); } }
 
+// Запись копии заявки на сервер в РФ (152-ФЗ) для кабинета cabinet.nikalimp.ru
+$host = strtolower(preg_replace('/^www\./i', '', explode(':', (string)($_SERVER['HTTP_HOST'] ?? 'eco-system.pro'))[0]));
+if (!preg_match('/^[a-z0-9.-]+$/', $host)) { $host = 'eco-system.pro'; }
+$leadsDir = dirname(__DIR__, 3) . '/leads/projects';
+if (!is_dir($leadsDir)) { @mkdir($leadsDir, 0700, true); }
+$page = $clean($_POST['page'] ?? (parse_url($_SERVER['HTTP_REFERER'] ?? '', PHP_URL_PATH) ?: '/'));
+$leadRecord = [
+  'time'    => date('c'),
+  'name'    => $name,
+  'contact' => $phone . ($email !== '' ? ' · ' . $email : ''),
+  'site'    => $host,
+  'task'    => implode("\n", $answers),
+  'offer'   => $source,
+  'page'    => $page,
+  'ip'      => $_SERVER['REMOTE_ADDR'] ?? '',
+];
+$saved = @file_put_contents($leadsDir . '/' . $host . '.jsonl', json_encode($leadRecord, JSON_UNESCAPED_UNICODE | JSON_UNESCAPED_SLASHES) . "\n", FILE_APPEND | LOCK_EX) !== false;
+
 $body = "Новая заявка с сайта pro-nas.pro\nИсточник: $source\n\nИмя: $name\nТелефон: $phone\nEmail: $email\n";
 if ($answers) { $body .= "\nОтветы брифинга:\n" . implode("\n", $answers) . "\n"; }
 $body .= "\nСогласие на обработку ПДн: да\nДата: " . date('d.m.Y H:i') . "\n";
