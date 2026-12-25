@@ -5,6 +5,7 @@ import { home } from "@/content/home";
 import { site } from "@/content/site";
 import { cn } from "@/lib/utils";
 import { ContactFields, sendLead } from "./lead-form";
+import { reachMetrikaGoal } from "./cookie-banner";
 import { Button } from "./ui/button";
 
 // Квиз «Брифинг для подготовки к интеграции». В HTML — все шаги одной формой (работает без JS),
@@ -47,7 +48,8 @@ export function Quiz() {
         try {
           await sendLead(e.currentTarget);
           setState("sent");
-          (window as unknown as { ym?: (...a: unknown[]) => void }).ym?.(site.metrikaId, "reachGoal", "quiz");
+          reachMetrikaGoal("quiz_done");
+          reachMetrikaGoal("lead");
         } catch {
           setState("error");
         }

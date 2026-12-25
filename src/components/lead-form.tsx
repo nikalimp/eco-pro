@@ -2,6 +2,7 @@
 import { useEffect, useState } from "react";
 import { site } from "@/content/site";
 import { cn } from "@/lib/utils";
+import { reachMetrikaGoal } from "./cookie-banner";
 import { Button } from "./ui/button";
 
 // Форма заявки. Без JavaScript — обычный POST на обработчик на хостинге (он вернёт на сайт с ?sent=1),
@@ -70,7 +71,7 @@ export function LeadForm({ source = "Записаться на встречу",
         try {
           await sendLead(e.currentTarget);
           setState("sent");
-          (window as unknown as { ym?: (...a: unknown[]) => void }).ym?.(site.metrikaId, "reachGoal", "lead");
+          reachMetrikaGoal("lead");
         } catch {
           setState("error");
         }
