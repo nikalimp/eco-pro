@@ -1,15 +1,18 @@
 import type { Metadata } from "next";
+import Link from "next/link";
 import { notFound } from "next/navigation";
+import { ArrowRight } from "lucide-react";
 import { industries, industryBySlug } from "@/content/industries";
 import { directionBySlug } from "@/content/directions";
 import { casesByIndustry } from "@/content/cases";
+import { facilityObjects } from "@/content/objects";
 import { site } from "@/content/site";
 import { Container, PageHero, Section, SectionHead } from "@/components/container";
 import { CaseGrid, CtaBlock, DirectionCard } from "@/components/blocks";
 import { FaqList } from "@/components/faq";
 import { Button } from "@/components/ds";
 import { JsonLd } from "@/components/json-ld";
-import { faqSchema, graph, industrySchema } from "@/lib/schema";
+import { breadcrumbs, faqSchema, graph, industrySchema } from "@/lib/schema";
 
 export const dynamicParams = false;
 export function generateStaticParams() {
@@ -34,9 +37,15 @@ export default async function IndustryPage({ params }: { params: Promise<{ slug:
   const cs = casesByIndustry(i.slug);
   const ds = i.directions.map(directionBySlug).filter((x) => x !== undefined);
 
+  const crumbs = [
+    { name: "Главная", path: "/" },
+    { name: "Отрасли", path: "/industries/" },
+    { name: i.title, path },
+  ];
+
   return (
     <>
-      <JsonLd data={graph(industrySchema(i), faqSchema(i.faq))} />
+      <JsonLd data={graph(industrySchema(i), faqSchema(i.faq), breadcrumbs(crumbs))} />
 
       <PageHero center eyebrow={i.label} title={i.h1} answer={i.answer}>
         <Button asChild size="lg" className="mt-9"><a href={site.cta.href}>{site.cta.label}</a></Button>
@@ -68,6 +77,33 @@ export default async function IndustryPage({ params }: { params: Promise<{ slug:
           </div>
         </Container>
       </Section>
+
+      {i.slug === "manufacturing-logistics" && (
+        <Section className="bg-card">
+          <Container>
+            <SectionHead
+              eyebrow="объекты и парки"
+              title="Крупнейшие логистические и индустриальные парки"
+              text="Справочник сценариев удалённого видеомониторинга для складов, распределительных центров и производственных площадок класса A в регионах России."
+            />
+            <div data-reveal className="grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
+              {facilityObjects.map((o) => (
+                <Link key={o.slug} href={`/objects/${o.slug}/`} className="ds-tile ds-tile-click group flex flex-col p-6">
+                  <p className="ds-eyebrow">{o.city}</p>
+                  <h3 className="ds-h5 mt-2 group-hover:text-[var(--c-brand)]">{o.shortName}</h3>
+                  <p className="ds-small mt-2 flex-1">{o.classLabel} · {o.area}</p>
+                  <span className="mt-4 inline-flex items-center gap-1.5 text-[14px] font-medium group-hover:text-[var(--c-brand)]">
+                    Открыть паспорт<ArrowRight className="size-4" aria-hidden="true" />
+                  </span>
+                </Link>
+              ))}
+            </div>
+            <div className="mt-8 flex justify-center">
+              <Button asChild variant="secondary"><Link href="/objects/">Все объекты на карте</Link></Button>
+            </div>
+          </Container>
+        </Section>
+      )}
 
       <Section>
         <Container className="max-w-4xl">

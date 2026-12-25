@@ -14,7 +14,7 @@ import { DocCard, DocLightboxes } from "@/components/doc-gallery";
 import { licenses, partners } from "@/content/documents";
 import Link from "next/link";
 import { JsonLd } from "@/components/json-ld";
-import { directionSchema, faqSchema, graph } from "@/lib/schema";
+import { breadcrumbs, directionSchema, faqSchema, graph } from "@/lib/schema";
 
 export const dynamicParams = false;
 export function generateStaticParams() {
@@ -39,9 +39,15 @@ export default async function DirectionPage({ params }: { params: Promise<{ slug
   const inds = d.industries.map(industryBySlug).filter((x) => x !== undefined);
   const rel = d.related.map((s) => directions.find((x) => x.slug === s)).filter((x) => x !== undefined);
 
+  const crumbs = [
+    { name: "Главная", path: "/" },
+    { name: "Направления", path: "/services/" },
+    { name: `${d.code} — ${d.title}`, path: `/services/${d.slug}/` },
+  ];
+
   return (
     <>
-      <JsonLd data={graph(directionSchema(d), faqSchema(d.faq))} />
+      <JsonLd data={graph(directionSchema(d), faqSchema(d.faq), breadcrumbs(crumbs))} />
 
       {/* Хлебных крошек нет: страница направления доступна из меню (правки Ника 17.11). Круговая схема контура — справа в первом экране */}
       <PageHero eyebrow={d.code} title={d.h1} lead={d.tagline} answer={d.answer} aside={<ContourScheme code={d.code} active={d.contour} />}>
