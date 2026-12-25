@@ -2,6 +2,7 @@
 import { site } from "@/content/site";
 import type { Direction, Faq } from "@/content/directions";
 import type { Industry } from "@/content/industries";
+import type { FacilityObject } from "@/content/objects";
 
 export const orgId = `${site.url}/#org`;
 export const websiteId = `${site.url}/#website`;
@@ -106,6 +107,40 @@ export function caseSchema(c: { id: string; title: string; text: string; tag: st
     publisher: { "@id": orgId },
     mainEntityOfPage: `${site.url}/cases/${c.id}/`,
   };
+}
+
+export function objectSchema(o: FacilityObject): Record<string, unknown>[] {
+  const path = `/objects/${o.slug}/`;
+  const placeId = `${site.url}${path}#place`;
+  return [
+    {
+      "@type": "Place",
+      "@id": placeId,
+      name: o.name,
+      description: `${o.kindLabel}, ${o.classLabel}. ${o.area}.`,
+      address: {
+        "@type": "PostalAddress",
+        streetAddress: o.address,
+        addressLocality: o.city,
+        addressRegion: o.region,
+        addressCountry: "RU",
+      },
+      geo: {
+        "@type": "GeoCoordinates",
+        latitude: o.geo.lat,
+        longitude: o.geo.lon,
+      },
+    },
+    {
+      "@type": "Service",
+      name: o.h1,
+      serviceType: "Удалённый видеомониторинг и ситуационный центр",
+      description: o.answer,
+      url: `${site.url}${path}`,
+      provider: { "@id": orgId },
+      areaServed: { "@id": placeId },
+    },
+  ];
 }
 
 export function graph(...nodes: (Record<string, unknown> | null | false | undefined)[]) {

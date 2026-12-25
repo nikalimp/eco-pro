@@ -4,6 +4,7 @@ import { directions } from "@/content/directions";
 import { industries } from "@/content/industries";
 import { cases } from "@/content/cases";
 import { glossary } from "@/content/glossary";
+import { facilityObjects } from "@/content/objects";
 import { getPosts } from "@/lib/posts";
 
 export const dynamic = "force-static";
@@ -19,6 +20,8 @@ export default function sitemap(): MetadataRoute.Sitemap {
     { url: `${site.url}/industries/`, priority: 0.8 },
     ...industries.map((i) => ({ url: `${site.url}/industries/${i.slug}/`, priority: 0.8 })),
     { url: `${site.url}/cases/`, priority: 0.8 },
+    { url: `${site.url}/objects/`, priority: 0.7 },
+    ...facilityObjects.map((o) => ({ url: `${site.url}/objects/${o.slug}/`, priority: 0.7 })),
     { url: `${site.url}/documents/`, priority: 0.6 },
     { url: `${site.url}/glossary/`, priority: 0.6 },
     ...glossary.terms.map((t) => ({ url: `${site.url}/glossary/${t.id}/`, priority: 0.5 })),

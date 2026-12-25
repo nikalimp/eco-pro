@@ -4,6 +4,7 @@ import { site } from "@/content/site";
 import { directions } from "@/content/directions";
 import { industries } from "@/content/industries";
 import { cases } from "@/content/cases";
+import { facilityObjects } from "@/content/objects";
 import { docsCompany, letters, licenses } from "@/content/documents";
 import { home, homeFaq } from "@/content/home";
 import { getPosts } from "./posts";
@@ -37,6 +38,10 @@ ${directions.map((d) => `- [${d.code} — ${d.title}](${site.url}/services/${d.s
 ## Отрасли
 ${industries.map((i) => `- [${i.title}](${site.url}/industries/${i.slug}/): ${i.short}`).join("\n")}
 
+## Логистические и индустриальные объекты
+- [Справочник объектов и карта площадок](${site.url}/objects/)
+${facilityObjects.map((o) => `- [${o.name} (${o.city})](${site.url}/objects/${o.slug}/): ${o.classLabel}, ${o.area}`).join("\n")}
+
 ## Кейсы
 - [Все кейсы внедрения](${site.url}/cases/)
 ${cases.map((k) => `- [${k.tag}: ${k.title}](${site.url}/cases/${k.id}/): ${k.value} — ${k.valueLabel}`).join("\n")}
@@ -63,11 +68,14 @@ export function llmsFullTxt() {
   const indBlocks = industries.map(
     (i) => `## ${i.h1}\nURL: ${site.url}/industries/${i.slug}/\n\n${i.answer}\n\nЗадачи:\n${i.tasks.map((t) => `- ${t}`).join("\n")}\n\nВопросы:\n${i.faq.map((f) => `- ${f.q} ${f.a}`).join("\n")}`,
   );
+  const objBlocks = facilityObjects.map(
+    (o) => `## ${o.h1}\nURL: ${site.url}/objects/${o.slug}/\n\n${o.answer}\n\nХарактеристики:\n${o.facts.map(([k, v]) => `- ${k}: ${v}`).join("\n")}\n\nВопросы:\n${o.faq.map((f) => `- ${f.q} ${f.a}`).join("\n")}`,
+  );
   const caseBlock = cases.map((k) => `## ${k.tag}: ${k.title}\nURL: ${site.url}/cases/${k.id}/\nМасштаб: ${k.scale}\n\n${k.situation.join(" ")}\n\nРезультат: ${k.results.join("; ")}.${k.economics ? `\n\nЭкономика: ${k.economics}` : ""}`).join("\n\n");
   const steps = home.path.steps.map((s, n) => `${n + 1}. ${s.title}: ${s.text}`).join("\n");
   const team = home.team.people.map((p) => `- ${p.name} — ${p.role}`).join("\n");
   const posts = getPosts().map((p) => `## ${p.title}\nURL: ${site.url}/blog/${p.slug}/\nДата: ${p.updated ?? p.date}\n\n${p.body}`);
   return plain(
-    `${llmsTxt()}\n---\n\n# Частые вопросы\n\n${homeFaq.map((f) => `- ${f.q} ${f.a}`).join("\n")}\n\n---\n\n# Направления\n\n${dirBlocks.join("\n\n")}\n\n---\n\n# Отрасли\n\n${indBlocks.join("\n\n")}\n\n---\n\n# Кейсы внедрения\n\n${caseBlock}\n\n---\n\n# Как начинается работа\n\n${steps}\n\n---\n\n# Команда\n\n${team}\n${posts.length ? `\n---\n\n# Статьи\n\n${posts.join("\n\n")}\n` : ""}`,
+    `${llmsTxt()}\n---\n\n# Частые вопросы\n\n${homeFaq.map((f) => `- ${f.q} ${f.a}`).join("\n")}\n\n---\n\n# Направления\n\n${dirBlocks.join("\n\n")}\n\n---\n\n# Отрасли\n\n${indBlocks.join("\n\n")}\n\n---\n\n# Логистические и индустриальные объекты\n\n${objBlocks.join("\n\n")}\n\n---\n\n# Кейсы внедрения\n\n${caseBlock}\n\n---\n\n# Как начинается работа\n\n${steps}\n\n---\n\n# Команда\n\n${team}\n${posts.length ? `\n---\n\n# Статьи\n\n${posts.join("\n\n")}\n` : ""}`,
   );
 }

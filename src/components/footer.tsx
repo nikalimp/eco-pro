@@ -34,6 +34,7 @@ export function Footer() {
             {nav.filter((n) => !["/services/", "/industries/"].includes(n.href)).map((n) => (
               <li key={n.href}><Link href={n.href} className={link}>{n.label}</Link></li>
             ))}
+            <li><Link href="/objects/" className={link}>Объекты и парки</Link></li>
             <li><Link href="/glossary/" className={link}>Глоссарий</Link></li>
             <li><Link href="/documents/" className={link}>Лицензии и рекомендации</Link></li>
             <li><Link href="/account/" className={link}>Личный кабинет</Link></li>

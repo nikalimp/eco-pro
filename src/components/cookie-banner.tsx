@@ -1,19 +1,24 @@
 "use client";
 
 import { useEffect, useState } from "react";
+import { site } from "@/content/site";
 
 const STORAGE_KEY = "eco-pro-analytics-consent";
+const DEFER_MS = 3500;
 type Consent = "accepted" | "declined";
 type Metrika = ((...args: unknown[]) => void) & { a?: unknown[][]; l?: number };
 
-function loadMetrika(id: number) {
+export function loadMetrika(id: number) {
+  if (!id || typeof window === "undefined") return;
   const src = `https://mc.yandex.ru/metrika/tag.js?id=${id}`;
   if (Array.from(document.scripts).some((script) => script.src === src)) return;
 
   const global = window as Window & { ym?: Metrika };
-  const ym: Metrika = global.ym ?? ((...args) => {
-    (ym.a ??= []).push(args);
-  });
+  const ym: Metrika =
+    global.ym ??
+    ((...args) => {
+      (ym.a ??= []).push(args);
+    });
   global.ym = ym;
   ym.l ??= Date.now();
   ym(id, "init", {
@@ -23,6 +28,7 @@ function loadMetrika(id: number) {
     url: location.href,
     accurateTrackBounce: true,
     trackLinks: true,
+    webvisor: false,
   });
 
   const script = document.createElement("script");
@@ -31,20 +37,68 @@ function loadMetrika(id: number) {
   document.head.appendChild(script);
 }
 
+// Отправка цели в Яндекс.Метрику. Если согласие уже дано, а скрипт ещё ждёт отложенной загрузки,
+// подгружаем счётчик сразу, чтобы не потерять конверсию.
+export function reachMetrikaGoal(goal: string) {
+  const id = site.metrikaId;
+  if (!id || typeof window === "undefined") return;
+  try {
+    if (localStorage.getItem(STORAGE_KEY) === "accepted") loadMetrika(id);
+  } catch {}
+  (window as Window & { ym?: Metrika }).ym?.(id, "reachGoal", goal);
+}
+
 export function CookieBanner({ metrikaId }: { metrikaId: number }) {
   const [visible, setVisible] = useState(false);
 
   useEffect(() => {
     if (!metrikaId) return;
+    let saved: string | null = null;
     try {
-      const saved = localStorage.getItem(STORAGE_KEY);
-      if (saved === "accepted") {
-        loadMetrika(metrikaId);
-        return;
-      }
-      if (saved === "declined") return;
+      saved = localStorage.getItem(STORAGE_KEY);
     } catch {}
-    setVisible(true);
+
+    if (saved === "declined") return;
+    if (saved !== "accepted") {
+      setVisible(true);
+      return;
+    }
+
+    // Отложенная загрузка Метрики (exp-007): до первого взаимодействия пользователя или через 3,5 с простоя,
+    // чтобы не мешать LCP и основному потоку на мобильных.
+    let loaded = false;
+    const events: (keyof WindowEventMap)[] = ["pointerdown", "keydown", "scroll", "touchstart"];
+    let timer: number | undefined;
+    let idleId: number | undefined;
+
+    const cleanup = () => {
+      events.forEach((ev) => window.removeEventListener(ev, trigger));
+      if (timer !== undefined) window.clearTimeout(timer);
+      if (idleId !== undefined && "cancelIdleCallback" in window) {
+        (window as Window & { cancelIdleCallback: (id: number) => void }).cancelIdleCallback(idleId);
+      }
+    };
+
+    const trigger = () => {
+      if (loaded) return;
+      loaded = true;
+      cleanup();
+      loadMetrika(metrikaId);
+    };
+
+    events.forEach((ev) => window.addEventListener(ev, trigger, { once: true, passive: true }));
+    timer = window.setTimeout(() => {
+      if ("requestIdleCallback" in window) {
+        idleId = (window as Window & { requestIdleCallback: (cb: () => void, opts?: { timeout: number }) => number }).requestIdleCallback(
+          trigger,
+          { timeout: 1500 },
+        );
+      } else {
+        trigger();
+      }
+    }, DEFER_MS);
+
+    return cleanup;
   }, [metrikaId]);
 
   if (!visible) return null;
