@@ -1,7 +1,10 @@
 import type { Metadata } from "next";
+import Link from "next/link";
 import { directions } from "@/content/directions";
+import { industries } from "@/content/industries";
 import { Container, Section, SectionHead } from "@/components/container";
-import { CtaBlock, DirectionCard } from "@/components/blocks";
+import { CtaBlock, DirectionCard, IndustryCard } from "@/components/blocks";
+import { Button } from "@/components/ds";
 import { JsonLd } from "@/components/json-ld";
 import { graph, itemList } from "@/lib/schema";
 
@@ -26,6 +29,24 @@ export default function Directions() {
           />
           <div data-reveal className="grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
             {directions.map((d) => <DirectionCard key={d.slug} d={d} />)}
+          </div>
+        </Container>
+      </Section>
+      <Section className="bg-card">
+        <Container>
+          <SectionHead
+            eyebrow="отрасли"
+            title="Где работает экосистема ECO-PRO"
+            text="Направления собираются в единый контур под задачи конкретной отрасли: от контроля касс и выкладки в рознице до охраны труда на производстве и в логистике."
+          />
+          <div data-reveal className="grid gap-4 md:grid-cols-3">
+            {industries.map((i) => <IndustryCard key={i.slug} i={i} />)}
+          </div>
+          <div className="mt-10 flex flex-wrap justify-center gap-3">
+            <Button asChild variant="secondary"><Link href="/cases/">Кейсы внедрения</Link></Button>
+            <Button asChild variant="secondary"><Link href="/objects/">Объекты и логистические парки</Link></Button>
+            <Button asChild variant="secondary"><Link href="/glossary/">Глоссарий терминов</Link></Button>
+            <Button asChild variant="secondary"><Link href="/documents/">Лицензии и рекомендации</Link></Button>
           </div>
         </Container>
       </Section>
