@@ -12,6 +12,10 @@
   @media (prefers-reduced-motion: no-preference) { .site-live::before { animation: site-pulse 2s ease-in-out infinite; } }
   @keyframes site-pulse { 50% { opacity: .35; } }
 
+  /* Закрытые CSS :target модалки не верстаются и не грузят картинки до открытия */
+  .modal-cv { content-visibility: hidden; }
+  .modal-cv:target { content-visibility: visible; }
+
   /* Первый экран внутренних страниц */
   .page-hero { padding-block: clamp(3rem, 2rem + 4vw, 6.5rem) clamp(3rem, 2rem + 3vw, 5rem); }
 

@@ -1,7 +1,7 @@
 "use client";
 import { useEffect, useRef, useState } from "react";
 import Image from "next/image";
-import { home } from "@/content/home";
+import type { home } from "@/content/home";
 import { site } from "@/content/site";
 import { cn } from "@/lib/utils";
 import { ContactFields, sendLead } from "./lead-form";
@@ -11,15 +11,19 @@ import { Button } from "./ui/button";
 // Квиз «Брифинг для подготовки к интеграции». В HTML — все шаги одной формой (работает без JS),
 // с JavaScript — по одному шагу с прогрессом. Ответы уходят в тот же обработчик, что и заявка.
 // Нулевой шаг — обложка по центру: надзаголовок, заголовок, текст и кнопка «Начать» (правки Ника 18.11).
-export function Quiz() {
-  const q = home.quiz;
+export function Quiz({ data: q }: { data: typeof home.quiz }) {
   const total = q.steps.length + 1;
   const [step, setStep] = useState(0);
   const [started, setStarted] = useState(false);
   const [js, setJs] = useState(false);
   const [state, setState] = useState<"idle" | "sending" | "sent" | "error">("idle");
   const formRef = useRef<HTMLFormElement>(null);
-  useEffect(() => setJs(true), []);
+  useEffect(() => {
+    const onHash = () => { if (location.hash === "#brifing") setJs(true); };
+    onHash();
+    window.addEventListener("hashchange", onHash);
+    return () => window.removeEventListener("hashchange", onHash);
+  }, []);
 
   const current = step < q.steps.length ? q.steps[step] : q.final;
   const answered = () => {

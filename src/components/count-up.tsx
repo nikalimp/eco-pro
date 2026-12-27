@@ -13,13 +13,21 @@ export function CountUp({ value, className }: { value: string; className?: strin
   useEffect(() => {
     const el = ref.current;
     if (!el || !m || Number.isNaN(target) || matchMedia("(prefers-reduced-motion: reduce)").matches) return;
-    if (el.getBoundingClientRect().top < innerHeight) return; // уже видно — не дёргаем
     const fmt = (n: number) => `${m[1]}${n}${m[3]}`;
-    setShown(fmt(0));
     let raf = 0;
+    let initial = true;
     const io = new IntersectionObserver(([e]) => {
+      if (initial) {
+        initial = false;
+        if (e.isIntersecting || e.boundingClientRect.top < innerHeight) {
+          io.disconnect();
+          return; // уже видно — не дёргаем
+        }
+        return;
+      }
       if (!e.isIntersecting) return;
       io.disconnect();
+      setShown(fmt(0));
       const t0 = performance.now(), dur = 1400;
       const tick = (t: number) => {
         const k = Math.min(1, (t - t0) / dur);

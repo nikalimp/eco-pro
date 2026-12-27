@@ -1,6 +1,11 @@
 /* Главная (бывшая /3/, итерация v3 16.11) — только то, чего нет в дизайн-системе: орбита задач, стопка этапов, экосистема,
    лестница воровства власти, формула ROI, карта. Цвета и движение — из токенов ds. Чертежи — на светлой подложке .iso-light (site.css). */
 
+/* Отложенный рендер секций ниже первого экрана (стандарт скорости) */
+.v3 > section.ds-section { content-visibility: auto; contain-intrinsic-size: auto 720px; }
+@media (max-width: 1023px) { .v3 > section.v3-orbit-track { content-visibility: auto; contain-intrinsic-size: auto 720px; } }
+@media (min-width: 1024px) { .v3 > section#indeks.ds-section { content-visibility: visible; } }
+
 /* География: регионы на светлом */
 .v3-geo .geo-reg { fill: #e6e6e6; stroke: #fff; stroke-width: .9; }
 .v3-geo .geo-reg.is-on { fill: var(--c-brand); cursor: pointer; outline: none; transition: fill var(--dur-fast) var(--ease-productive); }

@@ -2,13 +2,19 @@
 import { useEffect, useRef, useState } from "react";
 import Link from "next/link";
 import { ArrowLeft, ArrowRight } from "lucide-react";
-import type { Case } from "@/content/cases";
 import { CornerArrow } from "@/components/corner-arrow";
+
+export type CaseSlideItem = {
+  id: string;
+  title: string;
+  scale: string;
+  metric?: { value: string; label: string };
+};
 
 // Кейсы для CEO — компактные карточки в ленте с привязкой (scroll-snap). Вся карточка — ссылка, красная обводка,
 // стрелка ↗ справа от заголовка (правки Ника 18.11). Под лентой — ползунок как на nikalimp.ru: стрелки по краям,
 // между ними полоса прокрутки. Все карточки — в HTML: без JavaScript ленту можно прокрутить вручную.
-export function CaseSlider({ items }: { items: Case[] }) {
+export function CaseSlider({ items }: { items: CaseSlideItem[] }) {
   const track = useRef<HTMLDivElement>(null);
   const [pos, setPos] = useState(0); // 0…1000 — доля прокрутки
 
@@ -19,9 +25,8 @@ export function CaseSlider({ items }: { items: Case[] }) {
       const max = el.scrollWidth - el.clientWidth;
       setPos(max > 0 ? Math.round((el.scrollLeft / max) * 1000) : 0);
     };
-    on();
     el.addEventListener("scroll", on, { passive: true });
-    window.addEventListener("resize", on);
+    window.addEventListener("resize", on, { passive: true });
     return () => { el.removeEventListener("scroll", on); window.removeEventListener("resize", on); };
   }, []);
 
@@ -50,10 +55,10 @@ export function CaseSlider({ items }: { items: Case[] }) {
               <CornerArrow className="mt-0.5" />
             </span>
             <span className="ds-small mt-2">{c.scale}</span>
-            {c.metrics[0] && (
+            {c.metric && (
               <span className="mt-auto flex flex-col pt-8">
-                <span className="ds-accent text-4xl font-normal tracking-tight sm:text-5xl">{c.metrics[0].value}</span>
-                <span className="ds-small mt-1">{c.metrics[0].label}</span>
+                <span className="ds-accent text-4xl font-normal tracking-tight sm:text-5xl">{c.metric.value}</span>
+                <span className="ds-small mt-1">{c.metric.label}</span>
               </span>
             )}
           </Link>
