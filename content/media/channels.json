@@ -149,12 +149,12 @@
    "max": "off"
   },
   "risk-based-contractor": {
-   "tg": "error",
+   "tg": "https://t.me/ecosystempro/7",
    "tg_error": "Telegram: {\"ok\":false,\"error_code\":401,\"description\":\"Unauthorized\"}",
    "max": "off"
   },
   "restaurant-kitchen-video-control": {
-   "tg": "error",
+   "tg": "https://t.me/ecosystempro/6",
    "tg_error": "Telegram: {\"ok\":false,\"error_code\":401,\"description\":\"Unauthorized\"}",
    "max": "off"
   }
