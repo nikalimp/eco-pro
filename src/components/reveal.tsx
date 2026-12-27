@@ -9,6 +9,7 @@ export function Reveal() {
   const path = usePathname();
   useEffect(() => {
     const els = Array.from(document.querySelectorAll<HTMLElement>("[data-reveal]:not(.in)"));
+    if (els.length === 0) return;
     if (!("IntersectionObserver" in window)) { els.forEach((e) => e.classList.add("in", "in-now")); return; }
     const io = new IntersectionObserver((entries) => {
       for (const e of entries) {

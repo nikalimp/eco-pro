@@ -1,11 +1,10 @@
 "use client";
 import { useState } from "react";
-import { home } from "@/content/home";
+import type { home } from "@/content/home";
 
 // Тест «Индекс управляемости CEO» (идея 1 документа итерации v3, одобрено 16.11). Самодиагностика, не расчёт индекса ЛК.
 // Вопросы и варианты — в HTML (видны без JavaScript); счёт — в браузере, ответы никуда не отправляются.
-export function IndexTest() {
-  const t = home.indexTest;
+export function IndexTest({ data: t }: { data: typeof home.indexTest }) {
   const [answers, setAnswers] = useState<Record<number, number>>({});
   const done = Object.keys(answers).length === t.questions.length;
   const max = t.questions.length * (t.scale.length - 1);

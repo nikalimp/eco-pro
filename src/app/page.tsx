@@ -157,7 +157,7 @@ export default function Home() {
       {/* 10. Кейсы для CEO — слайды-карточки (правки Ника 17.11; слайды 11–13, 19–21) */}
       <Section tone="layer" id="keisy">
         <Wrap><SectionHeader eyebrow={home.ceoCases.eyebrow} title={home.ceoCases.title} /></Wrap>
-        <div className="mt-12"><CaseSlider items={ceoCases} /></div>
+        <div className="mt-12"><CaseSlider items={ceoCases.map((c) => ({ id: c.id, title: c.title, scale: c.scale, metric: c.metrics[0] }))} /></div>
         <Wrap><div className="mt-10 flex justify-center"><Button asChild variant="secondary"><Link href="/cases/">Все кейсы</Link></Button></div></Wrap>
       </Section>
 
@@ -165,7 +165,7 @@ export default function Home() {
       <Section id="indeks">
         <Wrap>
           <SectionHeader eyebrow={home.indexTest.eyebrow} title={home.indexTest.title} text={home.indexTest.text} />
-          <div className="mt-12"><IndexTest /></div>
+          <div className="mt-12"><IndexTest data={home.indexTest} /></div>
         </Wrap>
       </Section>
 
@@ -283,7 +283,7 @@ export default function Home() {
               {home.ceo.quote.split(/\s(?=От\s)/).map((t, i, a) => <p key={i}>{i === 0 ? "«" : ""}{t}{i === a.length - 1 ? "»" : ""}</p>)}
             </blockquote>
             <figcaption className="mt-12 flex flex-col items-center gap-5 sm:flex-row sm:justify-center sm:text-left">
-              <Image src="/images/team/sergey-malyutenkov-studio.webp" alt="Сергей Малютенков, основатель и CEO ECO-PRO" width={96} height={96} className="size-24 shrink-0 rounded-full object-cover object-top" />
+              <Image src="/images/team/sergey-malyutenkov-avatar.webp" alt="Сергей Малютенков, основатель и CEO ECO-PRO" width={96} height={96} className="size-24 shrink-0 rounded-full object-cover object-top" />
               <div>
                 <p className="ds-h5 !text-lg">{home.ceo.name}, {home.ceo.role.charAt(0).toLowerCase() + home.ceo.role.slice(1)}</p>
                 <a href={site.contacts.ceoChannel} target="_blank" rel="noopener" className="mt-1 inline-block text-[15px] text-[var(--c-brand)] hover:underline">{home.ceo.channelLabel} ›</a>
