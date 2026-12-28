@@ -157,6 +157,10 @@
    "tg": "https://t.me/ecosystempro/6",
    "tg_error": "Telegram: {\"ok\":false,\"error_code\":401,\"description\":\"Unauthorized\"}",
    "max": "off"
+  },
+  "store-loss-weekly-review": {
+   "tg": "https://t.me/ecosystempro/8",
+   "max": "off"
   }
  }
 }
