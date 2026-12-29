@@ -161,6 +161,10 @@
   "store-loss-weekly-review": {
    "tg": "https://t.me/ecosystempro/8",
    "max": "off"
+  },
+  "empty-shelf-recovery": {
+   "tg": "https://t.me/ecosystempro/9",
+   "max": "off"
   }
  }
 }
