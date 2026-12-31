@@ -169,6 +169,10 @@
   "retail-stock-discrepancy": {
    "tg": "https://t.me/ecosystempro/10",
    "max": "off"
+  },
+  "store-manager-loss-kpi": {
+   "tg": "https://t.me/ecosystempro/11",
+   "max": "off"
   }
  }
 }
