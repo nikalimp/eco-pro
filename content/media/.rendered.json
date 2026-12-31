@@ -41,5 +41,10 @@
  "retail-stock-discrepancy": "aa167f64e207",
  "store-incident-follow-up": "b00fe60c9828",
  "store-loss-weekly-review": "f29b7db44c4a",
- "store-manager-loss-kpi": "af80fd799b02"
+ "store-manager-loss-kpi": "af80fd799b02",
+ "checkout-opening-delegation": "bbd46442bf86",
+ "loss-review-by-category": "f93b0acc73de",
+ "stock-transfer-receipt-checklist": "97666c11aa7b",
+ "store-losses-first-shift": "d2b1bf3ecdfb",
+ "store-shift-handover-tools": "5b42923ddd59"
 }
