@@ -173,6 +173,10 @@
   "store-manager-loss-kpi": {
    "tg": "https://t.me/ecosystempro/11",
    "max": "off"
+  },
+  "store-incident-follow-up": {
+   "tg": "https://t.me/ecosystempro/12",
+   "max": "off"
   }
  }
 }
