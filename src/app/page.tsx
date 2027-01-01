@@ -211,6 +211,10 @@ export default function Home() {
               </div>
             ))}
           </dl>
+          <div className="mt-10 flex flex-wrap justify-center gap-3">
+            <Button asChild variant="secondary"><Link href="/objects/">Объекты и логистические парки</Link></Button>
+            <Button asChild variant="secondary"><Link href="/glossary/">Глоссарий терминов</Link></Button>
+          </div>
         </Wrap>
       </Section>
 
