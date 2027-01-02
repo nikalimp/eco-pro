@@ -1,50 +1,12 @@
-# Выкладка после push в main (статьи контент-завода, ручные коммиты): тест → проверка теста → прод тем же коммитом.
-# Стандарт — «Публикация — стандарт», «Тест и прод параллельно». deploy-kit 2.0.0.
-# Адреса и папки — publish.json → targets: test (eco-pro.nikalimp.ru, noindex) и prod (eco-system.pro).
-# Секреты (Settings → Secrets and variables → Actions): FTP_HOST, FTP_USER, FTP_PASS — общие;
-#   FTP_DIR — папка теста (www/eco-pro.nikalimp.ru/), FTP_DIR_PROD — папка прода (www/eco-system.pro/).
-# api/config.php (токен бота, почта) в репозитории нет и выкладкой не трогается.
-name: Deploy
+name: Очередь публикаций
 on:
-  push:
-    branches: [main]
-    paths-ignore: ["specs/**", "*.md", "content/factory/**"]
   schedule:
-    - cron: "11 4 * * 1-5"   # очередь контент-завода: Пн–Пт 11:11 по Бангкоку
+    - cron: "11 4 * * 1-5"
   workflow_dispatch: {}
-concurrency: { group: deploy, cancel-in-progress: false }
+concurrency: { group: queue, cancel-in-progress: false }
 jobs:
-  # Очередь: статья дня из плана (ready, дата ≤ сегодня) → блог.
   queue:
-    permissions: { contents: write }
+    permissions: { contents: write, pull-requests: write, actions: write }
     uses: nikalimp/deploy-kit/.github/workflows/queue.yml@main
     with:
       config: content/factory/content.config.json
-  test:
-    needs: queue
-    if: github.event_name != 'schedule' || needs.queue.outputs.published == 'true'
-    permissions: { contents: write }   # deploy-kit коммитит обратно картинки статей
-    uses: nikalimp/deploy-kit/.github/workflows/site.yml@main
-    with:
-      target: test
-      ref: main  # выкладывать main вместе с коммитом очереди
-      adapter: ssh-ftp
-      site_dir: "."
-      out_dir: out
-      app_path: ""
-      rsync_exclude: "api/config.php api/logs/"
-    secrets: inherit
-  prod:
-    needs: test
-    if: needs.test.outputs.skipped != 'true'
-    permissions: { contents: write }
-    uses: nikalimp/deploy-kit/.github/workflows/site.yml@main
-    with:
-      target: prod
-      ref: ${{ needs.test.outputs.sha }}   # ровно та сборка, что прошла проверку на тесте
-      adapter: ssh-ftp
-      site_dir: "."
-      out_dir: out
-      app_path: ""
-      rsync_exclude: "api/config.php api/logs/"
-    secrets: inherit
