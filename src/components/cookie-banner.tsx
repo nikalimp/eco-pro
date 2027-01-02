@@ -9,7 +9,7 @@ type Consent = "accepted" | "declined";
 type Metrika = ((...args: unknown[]) => void) & { a?: unknown[][]; l?: number };
 
 export function loadMetrika(id: number) {
-  if (!id || typeof window === "undefined") return;
+  if (!id || typeof window === "undefined" || location.hostname !== new URL(site.url).hostname) return;
   const src = `https://mc.yandex.ru/metrika/tag.js?id=${id}`;
   if (Array.from(document.scripts).some((script) => script.src === src)) return;
 
@@ -41,7 +41,7 @@ export function loadMetrika(id: number) {
 // подгружаем счётчик сразу, чтобы не потерять конверсию.
 export function reachMetrikaGoal(goal: string) {
   const id = site.metrikaId;
-  if (!id || typeof window === "undefined") return;
+  if (!id || typeof window === "undefined" || location.hostname !== new URL(site.url).hostname) return;
   try {
     if (localStorage.getItem(STORAGE_KEY) === "accepted") loadMetrika(id);
   } catch {}
